@@ -16,8 +16,8 @@
 
 ## 0. 배포 주소 (2026-12-01)
 
-- 라이브: **https://yubom1988.github.io/yearend-gift-test-/**
-- 저장소: https://github.com/yubom1988/yearend-gift-test- (public, `main` 브랜치 루트 → GitHub Pages)
+- 라이브: **https://mytimezip.github.io/yearend-gift-test-/**
+- 저장소: https://github.com/mytimezip/yearend-gift-test- (public, `main` 브랜치 루트 → GitHub Pages)
 - 이 폴더의 `index.html`을 그대로 올린 상태이고, `og-image.png`(1200×630 공유 썸네일)가 `og:image`로 연결되어 있습니다.
 - 수정 후 반영: `index.html` 고친 뒤 같은 저장소 `main`에 push하면 1분 안에 자동 반영됩니다.
 
