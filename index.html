@@ -2,6 +2,14 @@
 <html lang="ko">
 <head>
 <meta charset="utf-8">
+<!-- Google Analytics 4 (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-1F6HGGRWD1"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-1F6HGGRWD1');
+</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#FFF3EA">
 <title>나의 연말 캐릭터 도감 | 내시간.zip</title>
@@ -397,6 +405,11 @@
 </div>
 
 <script>
+/* ---------------- GA4 이벤트 헬퍼 ---------------- */
+function track(name, params){
+  try { if (typeof gtag === 'function') gtag('event', name, params || {}); } catch (e) {}
+}
+
 const AXES = [
   { id:'ei', a:'out',     b:'in',      label:'에너지' },
   { id:'ns', a:'imagine', b:'real',    label:'보는 눈' },
@@ -1604,6 +1617,7 @@ function renderStart(){
     });
   });
   document.getElementById('startBtn').addEventListener('click', () => {
+    track('test_start');
     state.answers = [];
     clearParams();
     renderQuestion(0);
@@ -1693,7 +1707,7 @@ function showResult(typeId, push){
         <h4>${esc(gift.name)}</h4>
         <p class="price">${esc(gift.price)}</p>
         <p class="why">${esc(gift.why)}</p>
-        <a class="gbuy" href="${esc(productLink(gift))}" target="_blank" rel="noopener sponsored">지금 쿠팡 최저가 확인하기 →</a>
+        <a class="gbuy" id="giftBuy" href="${esc(productLink(gift))}" target="_blank" rel="noopener sponsored">지금 쿠팡 최저가 확인하기 →</a>
       </div>` : '';
 
   const sharedTag = push ? '' : `<span class="shared-tag">🔗 공유받은 도감이에요</span>`;
@@ -1718,7 +1732,7 @@ function showResult(typeId, push){
         ${giftCard}
       </div>
 
-      <a class="promo" href="${COUPON_BANNER}" target="_blank" rel="noopener sponsored">
+      <a class="promo" id="travelBanner" href="${COUPON_BANNER}" target="_blank" rel="noopener sponsored">
         <span class="badge">🎄 연말 한정 특가</span>
         <strong>크리스마스 트래블위크 혜택 모음</strong>
         <small>연말 호캉스 · 스키 리프트권 · 테마파크 특가 보러가기 →</small>
@@ -1752,8 +1766,23 @@ function showResult(typeId, push){
     </section>`;
 
   bindTabs(app);
-  document.getElementById('copyBtn').addEventListener('click', () => copyShare(id));
-  document.getElementById('saveBtn').addEventListener('click', () => saveCard(id));
+  document.getElementById('copyBtn').addEventListener('click', () => {
+    track('share_click', { character_type: id });
+    copyShare(id);
+  });
+  document.getElementById('saveBtn').addEventListener('click', () => {
+    track('card_save', { character_type: id });
+    saveCard(id);
+  });
+  const gbuy = document.getElementById('giftBuy');
+  if (gbuy) gbuy.addEventListener('click', () => {
+    track('coupang_click', { character_type: id, product_name: gift ? gift.name : '' });
+  });
+  const travel = document.getElementById('travelBanner');
+  if (travel) travel.addEventListener('click', () => {
+    track('travel_banner_click', { character_type: id });
+  });
+  if (complete) track('test_complete', { character_type: id });
   document.getElementById('resetBtn').addEventListener('click', () => {
     state.answers = [];
     clearParams();
