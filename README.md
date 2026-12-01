@@ -2,14 +2,14 @@
 
 `index.html` 파일 하나로 동작하는 모바일 웹 심리테스트입니다. 서버·빌드 없이 그대로 올리면 됩니다.
 
-- **12문항 · 2지선다** 스토리형 연말 테스트 (문항·선택지 문구는 그대로 유지)
+- **12문항 · 2지선다** 스토리형 연말 테스트
 - 겉으로는 **16마리 연말 캐릭터**, 속은 **4개 축(축당 3문항)** 채점 → 동점이 나오지 않습니다
 - **도감 카드 UI**: 흰 티켓 카드(좌우 반원 노치 + 점선) 안에 `소개` / `TMI` 탭
   - `소개` 탭 — 캐릭터 일러스트 + **특징 2개** + **레벨 3개(Lv.6~9)** + **LIKE 3 / HATE 3**
   - `TMI` 탭 — 겉과 속 스토리 2문단 + 「어? 이거 완전 난데?」 체크 5개 + 「연말 주의보」
 - 결과는 캐릭터마다 **고유 팔레트**(포인트 컬러·틴트·진한 글자)가 화면 전체에 적용됩니다
 - 결과 화면에서 **도감 카드를 1080×1470 PNG로 생성**해 저장(모바일은 길게 눌러 저장) + 결과 링크 공유
-- 결과마다 **찰떡 연말 선물 1개**(쿠팡파트너스 링크)와 **크리스마스 트래블위크 배너**
+- 결과마다 **찰떡 연말 선물 1개**(쿠팡파트너스 링크)와 **크리스마스 트래블위크 배너** — 도감 카드·한마디 바로 아래에 배치
 - `?type=cat` 공유 링크로 같은 도감이 바로 복원됩니다(예전 `?result=cat` 링크도 계속 동작)
 
 > 화면에는 `MBTI` 같은 영문 유형 표기를 쓰지 않습니다. 캐릭터 이름과 한국어 스위치(에너지·보는 눈·판단·준비)로만 보여 줍니다.
@@ -93,18 +93,21 @@ cat:{ a:'#F7872D', t:'#FFF1E3', d:'#B4570D', h:'#DE6817', fur:'#FFF6EC' }
 
 공유 링크(`?type=deer`)를 받은 사람은 질문 없이 같은 도감을 바로 보고, 아래 "다시 테스트하기"로 자기 결과를 뽑을 수 있습니다.
 
-## 6. 동작 확인 메모 (2026-12-01, 도감 카드 리디자인 후 재검증)
+## 6. 동작 확인 메모 (2026-12-01, 문항·웃음포인트 문구 수정 + 쿠팡 클릭 개선 후 재검증)
 
-검증 스크립트: `tools/verify_gift_finder_v4.py`
+검증 스크립트: `tools/verify_gift_finder_v5.py`
 ```
-LD_LIBRARY_PATH=/workspace/.libs/usr/lib/x86_64-linux-gnu python3 tools/verify_gift_finder_v4.py
+# 로컬 파일 검사
+LD_LIBRARY_PATH=/workspace/.libs/usr/lib/x86_64-linux-gnu python3 tools/verify_gift_finder_v5.py
+# 라이브 검사 (캐시 우회 쿼리)
+LD_LIBRARY_PATH=/workspace/.libs/usr/lib/x86_64-linux-gnu python3 tools/verify_gift_finder_v5.py "https://mytimezip.github.io/yearend-gift-test-/?v=1"
 ```
 
-- 16캐릭터 × 쿠팡 단축 링크 16개(중복 0) 연결, `giftsFor`가 캐릭터당 1개 반환 — 전부 확인
+- 승인안 문구(5문항+Q11 힌트, 16캐릭터 DEX 특징·싫어요, 펭귄 한마디)를 **문자열 단위로 대조** — 코드·라이브 HTML 모두 일치
+- 결과 화면 순서: 도감 카드 → 한마디/태그 → **선물 카드 → 트래블위크 배너** → 스위치 → 궁합 → 저장/공유 (390×844 실화면 DOM 순서·좌표로 확인)
+- 16캐릭터 쿠팡 단축 링크 16개 고유 + 배너 1개, 17개 모두 HTTP 200 (2026-12-01 확인)
 - 2¹² = **4,096조합 완전 탐색 → 16유형 정확히 256조합씩**
-- 390×844 실클릭 12문항 → 결과 렌더, **JS 오류 0건**, 320·360·390 모두 가로 스크롤 없음
-- `소개`/`TMI` 탭 전환, 16마리 칩 눌러 미리보기, `?type=` 16개 복원, 예전 `?result=` 호환 확인
-- 도감 카드 PNG 생성·다운로드(`yearend-dex-<id>.png`)와 "꾹 눌러 저장" 시트 동작 확인
-- 결과 하단에 쿠팡 파트너스·쇼핑 커넥트 대가성 고지 문구 고정
-- 스크린샷: `downloads/gift-finder-v4-start.png`, `gift-finder-v4-q1.png`, `gift-finder-v4-result.png`, `gift-finder-v4-tmi.png`, `gift-finder-v4-card.png`
+- 390×844 실클릭 12문항 → 결과 렌더, **JS 오류 0건**, 16캐릭터 결과 화면 모두 텍스트 잘림·가로 스크롤 없음
+- 라이브 HTML이 로컬 `index.html`과 바이트 단위 동일, `?type=` 16개 복원, og:image·og:url·대가성 고지 유지
+- 스크린샷: `downloads/gift-finder-v5-start.png`, `gift-finder-v5-q1.png`, `gift-finder-v5-result-top.png`, `gift-finder-v5-result.png`, `gift-finder-v5-card.png`, `gift-finder-v5-penguin.png`, `gift-finder-v5-eagle-top.png`
 - 가격은 "가격대"와 "예상 범위"만 적어 두었습니다. 실제 최저가는 링크에서 확인하도록 안내 문구가 들어 있습니다.
