@@ -1,0 +1,2028 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#FFF3EA">
+<title>나의 연말 캐릭터 도감 | 내시간.zip</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎄</text></svg>">
+<meta name="description" content="12개의 연말 상황극으로 알아보는 나의 연말 캐릭터 도감. 16마리 중 하나와, 이 캐릭터에게 딱 맞는 연말 선물을 추천해 드려요.">
+<meta property="og:title" content="나의 연말 캐릭터 도감">
+<meta property="og:description" content="눈 오는 밤, 연말 파티, 트리 앞의 나는? 12문항으로 내 연말 캐릭터와 찰떡 선물을 찾아보세요.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://yubom1988.github.io/yearend-gift-test/">
+<meta property="og:site_name" content="내시간.zip">
+<meta property="og:image" content="https://yubom1988.github.io/yearend-gift-test/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="나의 연말 캐릭터 도감 - 16마리 중 내 캐릭터와 찰떡 선물 찾기">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="나의 연말 캐릭터 도감">
+<meta name="twitter:description" content="눈 오는 밤, 연말 파티, 트리 앞의 나는? 12문항으로 내 연말 캐릭터와 찰떡 선물을 찾아보세요.">
+<meta name="twitter:image" content="https://yubom1988.github.io/yearend-gift-test/og-image.png">
+<link rel="canonical" href="https://yubom1988.github.io/yearend-gift-test/">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+  :root{
+    --ink:#241E19;
+    --ink-2:#42382F;
+    --sub:#8B7E72;
+    --line:#EFE3D7;
+    --paper:#FFFFFF;
+    --bg:#FFF3EA;
+    --a:#F98A5B;
+    --t:#FFE7D8;
+    --d:#B85A22;
+    --h:#DE6817;
+    --sans:'Pretendard Variable',Pretendard,-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Noto Sans KR','Malgun Gothic',system-ui,sans-serif;
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html,body{margin:0;padding:0}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    font-family:var(--sans);
+    color:var(--ink);
+    background:var(--bg);
+    min-height:100dvh;
+    line-height:1.5;
+    letter-spacing:-.01em;
+    word-break:keep-all;
+    overflow-wrap:break-word;
+    overflow-x:hidden;
+    transition:background .35s ease;
+  }
+  .stage{
+    width:100%;max-width:430px;margin:0 auto;min-height:100dvh;
+    padding:calc(env(safe-area-inset-top) + 18px) 18px calc(env(safe-area-inset-bottom) + 22px);
+    display:flex;flex-direction:column;
+    background:var(--bg);
+    transition:background .35s ease;
+  }
+  @media (min-width:520px){
+    body{background:#EFE4D8}
+    .stage{box-shadow:0 0 70px rgba(80,50,25,.12)}
+  }
+  .screen{display:none;flex:1;flex-direction:column}
+  .screen.active{display:flex;animation:rise .4s cubic-bezier(.22,.7,.25,1) both}
+  @keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+  .grow{flex:1}
+
+  /* ---------- 머리글 ---------- */
+  .hdr{display:flex;align-items:flex-start;justify-content:space-between;gap:8px}
+  .hdr .kicker{
+    margin:0;font-size:10.5px;font-weight:800;letter-spacing:.055em;color:#A08F80;
+  }
+  .hdr h1{
+    margin:7px 0 0;font-size:clamp(27px,8.4vw,35px);line-height:1.16;
+    font-weight:900;letter-spacing:-.048em;color:var(--ink);
+  }
+  .hdr h1 em{font-style:normal;color:var(--h)}
+  .sym{flex:0 0 auto;display:flex;flex-direction:column;align-items:flex-end;gap:9px;padding-top:2px}
+  .sym .box{
+    width:64px;height:64px;border-radius:15px;background:var(--a);
+    display:grid;place-items:center;
+    box-shadow:0 8px 16px rgba(120,60,20,.16);
+  }
+  .sym .box svg{width:46px;height:46px;display:block}
+  .barcode{display:flex;align-items:stretch;gap:1.5px;height:20px;max-width:62px;padding-right:1px;overflow:hidden}
+  .barcode i{display:block;width:2px;height:100%;background:#2A211B}
+  .barcode i.w{width:3.5px}
+  .rule{height:3px;background:var(--a);border-radius:99px;margin:14px 0 0;opacity:.9}
+
+  .lede{margin:14px 0 0;font-size:12.5px;line-height:1.65;color:#6E6157;font-weight:500}
+  .lede b{color:var(--ink);font-weight:800}
+
+  /* ---------- 티켓 카드 ---------- */
+  .ticket{
+    position:relative;background:var(--paper);border-radius:20px;
+    margin:14px 0 0;padding:13px 13px 15px;
+    box-shadow:0 12px 28px rgba(96,58,25,.10),0 2px 4px rgba(96,58,25,.04);
+  }
+  .tabs{display:flex;align-items:center;gap:5px;margin:0 0 11px}
+  .tab{
+    appearance:none;border:0;font:inherit;cursor:pointer;
+    font-size:12px;font-weight:800;letter-spacing:-.02em;
+    padding:5px 12px;border-radius:7px;background:var(--t);color:var(--d);
+    transition:background .18s ease,color .18s ease;
+  }
+  .tab.on{background:var(--a);color:#fff}
+  .tab:active{transform:scale(.97)}
+  .tab-note{margin-left:auto;font-size:9.5px;font-weight:700;color:#B4A597;letter-spacing:-.01em}
+
+  .dex{display:grid;grid-template-columns:1.04fr .96fr;gap:9px;align-items:stretch}
+  .art{
+    background:var(--t);border-radius:13px;display:grid;place-items:center;
+    padding:4px;overflow:hidden;min-height:150px;
+  }
+  .art svg{width:100%;height:100%;max-height:210px;display:block}
+  .side{display:flex;flex-direction:column;gap:8px}
+  .feat{background:var(--t);border-radius:11px;padding:8px 9px 9px}
+  .feat h4,.lvl h4{margin:0 0 5px;font-size:11.5px;font-weight:900;letter-spacing:-.02em}
+  .feat h4{color:var(--d)}
+  .feat ul,.lvl ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:4px}
+  .feat li{position:relative;padding-left:9px;font-size:10.5px;line-height:1.42;font-weight:600;color:#4A3D33;letter-spacing:-.02em}
+  .feat li::before{content:"";position:absolute;left:0;top:.55em;width:4px;height:4px;border-radius:50%;background:var(--a)}
+  .lvl{background:var(--a);border-radius:11px;padding:8px 9px 9px;color:#fff}
+  .lvl h4{color:#fff;opacity:.95}
+  .lvl li{display:flex;align-items:baseline;justify-content:space-between;gap:4px;font-size:10.5px;font-weight:700;letter-spacing:-.02em;line-height:1.42}
+  .lvl li b{font-size:10px;font-weight:800;opacity:.98;white-space:nowrap}
+  .lvl li i{font-style:normal;flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+
+  /* 점선 + 좌우 노치 */
+  .perf{position:relative;height:0;margin:13px -13px;border-top:2px dashed #E9DCD0}
+  .perf i{
+    position:absolute;top:-12px;width:24px;height:24px;border-radius:50%;
+    background:var(--bg);box-shadow:inset 0 -1px 2px rgba(96,58,25,.07);
+  }
+  .perf i.l{left:-12px}
+  .perf i.r{right:-12px}
+  .perf span{
+    position:absolute;left:50%;top:-8px;transform:translateX(-50%);
+    background:#fff;padding:0 6px;font-size:9px;font-weight:800;letter-spacing:.16em;color:#C6B7A9;
+  }
+
+  .likes{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  .likes > div{border-radius:11px;padding:8px 9px 9px;background:var(--t)}
+  .likes > div.hate{background:#FFF0EE}
+  .likes h4{display:flex;align-items:center;gap:4px;margin:0 0 6px;font-size:11px;font-weight:900;letter-spacing:-.02em;color:var(--d)}
+  .likes .hate h4{color:#D9503C}
+  .likes h4 .en{font-size:9px;letter-spacing:.04em;opacity:.75;font-weight:800}
+  .likes ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:4px}
+  .likes li{position:relative;padding-left:9px;font-size:10.5px;line-height:1.42;font-weight:600;color:#4A3D33;letter-spacing:-.02em}
+  .likes li::before{content:"";position:absolute;left:0;top:.55em;width:4px;height:4px;border-radius:50%;background:var(--a)}
+  .likes .hate li::before{background:#E0715E}
+
+  /* ---------- TMI 탭 ---------- */
+  .tmi{display:flex;flex-direction:column;gap:10px}
+  .tmi h4{margin:0 0 5px;font-size:12px;font-weight:900;letter-spacing:-.03em;color:var(--ink)}
+  .tmi .story{font-size:12px;line-height:1.78;color:#4E443B;font-weight:500;letter-spacing:-.015em}
+  .tmi .story p{margin:0}
+  .tmi .story p + p{margin-top:7px}
+  .tmi .block{background:#FCF8F4;border-radius:12px;padding:11px 11px 12px}
+  .tmi .check{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:6px}
+  .tmi .check li{position:relative;padding-left:17px;font-size:11.5px;line-height:1.5;color:#443A31;font-weight:600;letter-spacing:-.02em}
+  .tmi .check li::before{
+    content:"✓";position:absolute;left:0;top:0;font-size:10px;font-weight:900;color:var(--a);
+  }
+  .tmi .warn{
+    margin:0;padding:10px 11px;border-radius:11px;background:#FFF1EF;
+    border:1px dashed #F0B9B0;font-size:11.5px;line-height:1.55;color:#8F3626;font-weight:700;letter-spacing:-.02em;
+  }
+  .tmi .warn b{display:block;font-size:9.5px;letter-spacing:.1em;color:#D9503C;margin-bottom:3px}
+
+  /* ---------- 16마리 도감 스트립 ---------- */
+  .strip{margin:14px 0 0}
+  .strip .h{display:flex;align-items:center;justify-content:space-between;margin:0 0 7px}
+  .strip .h b{font-size:10.5px;font-weight:800;color:#8B7E72;letter-spacing:-.01em}
+  .strip .h b i{font-style:normal;color:var(--h)}
+  .strip .row{display:grid;grid-template-columns:repeat(8,1fr);gap:5px}
+  .chip{
+    appearance:none;border:0;font:inherit;cursor:pointer;
+    aspect-ratio:1/1;border-radius:11px;background:#fff;display:grid;place-items:center;
+    box-shadow:0 2px 6px rgba(96,58,25,.06);overflow:hidden;padding:2px;
+    transition:transform .12s ease,box-shadow .18s ease;
+  }
+  .chip:active{transform:scale(.94)}
+  .chip.on{box-shadow:0 0 0 2.5px var(--a)}
+  .chip svg{width:100%;height:100%;display:block}
+
+  /* ---------- CTA ---------- */
+  .cd-wrap{
+    margin-top:auto;padding:26px 0 16px;display:flex;align-items:center;justify-content:center;gap:7px;
+    font-size:11.5px;font-weight:700;color:#A2937F;letter-spacing:-.01em;
+  }
+  .cd-wrap b{font-size:16px;font-weight:900;color:var(--h);letter-spacing:-.02em}
+  .cta-wrap{padding-top:0}
+  .cta{
+    display:flex;align-items:center;justify-content:center;gap:8px;width:100%;height:58px;
+    border:0;border-radius:13px;background:var(--a);color:#fff;font:inherit;
+    font-size:16.5px;font-weight:900;letter-spacing:-.02em;cursor:pointer;
+    box-shadow:0 12px 22px rgba(200,100,40,.24);
+    transition:transform .13s ease,box-shadow .2s ease,filter .2s ease;
+  }
+  .cta:active{transform:scale(.99);filter:brightness(.97)}
+  .cta-note{margin:9px 0 0;text-align:center;font-size:10.5px;color:#A6968A;line-height:1.55;letter-spacing:-.01em}
+  .cta-note b{color:#8B7E72}
+
+  /* ---------- 질문 화면 ---------- */
+  .progress{display:flex;align-items:center;gap:8px;margin:2px 0 0}
+  .progress .bar{flex:1;height:6px;border-radius:99px;background:#F6E3D5;overflow:hidden}
+  .progress .bar i{display:block;height:100%;border-radius:99px;background:var(--a);transition:width .35s cubic-bezier(.22,.7,.25,1)}
+  .progress .cnt{font-size:11px;font-weight:900;color:var(--h);letter-spacing:.02em;font-variant-numeric:tabular-nums}
+  .q-wrap{flex:1;display:flex;flex-direction:column;gap:22px;padding:clamp(22px,14vh,132px) 0 6px}
+  .qcard{
+    position:relative;background:#fff;border-radius:20px;padding:42px 22px 38px;text-align:center;
+    box-shadow:0 14px 30px rgba(96,58,25,.10),0 2px 4px rgba(96,58,25,.04);
+    animation:rise .38s cubic-bezier(.22,.7,.25,1) both;
+  }
+  .qcard .notch{
+    position:absolute;top:50%;width:26px;height:26px;margin-top:-13px;border-radius:50%;
+    background:var(--bg);box-shadow:inset 0 -1px 2px rgba(96,58,25,.07);
+  }
+  .qcard .notch.l{left:-13px}
+  .qcard .notch.r{right:-13px}
+  .qbadge{
+    display:inline-block;background:var(--a);color:#fff;font-size:15px;font-weight:900;
+    letter-spacing:.03em;padding:7px 20px;border-radius:7px;font-variant-numeric:tabular-nums;
+  }
+  .qcard h2{
+    margin:20px 0 0;font-size:21px;line-height:1.45;font-weight:900;letter-spacing:-.04em;color:var(--ink);
+  }
+  .qcard .hint{margin:9px 0 0;font-size:11.5px;color:#A2937F;font-weight:600;letter-spacing:-.01em}
+  .qcard .back{margin:16px 0 -6px;border:0;background:none;font:inherit;font-size:11px;font-weight:700;color:#B3A496;cursor:pointer;padding:6px}
+  .opts{display:flex;flex-direction:column;gap:9px;margin-top:auto}
+  .opt{
+    display:flex;align-items:flex-start;gap:11px;width:100%;text-align:left;cursor:pointer;
+    background:#fff;border:1.6px solid var(--a);border-radius:15px;padding:15px 14px;
+    font:inherit;color:inherit;box-shadow:0 4px 12px rgba(96,58,25,.05);
+    transition:background .16s ease,transform .12s ease,box-shadow .18s ease;
+    animation:rise .34s cubic-bezier(.22,.7,.25,1) both;
+  }
+  .opt:nth-child(1){animation-delay:.04s}
+  .opt:nth-child(2){animation-delay:.1s}
+  .opt:active{transform:scale(.99)}
+  .opt.on{background:var(--t);box-shadow:0 0 0 4px rgba(0,0,0,.03),0 6px 16px rgba(96,58,25,.10)}
+  .opt .ico{
+    flex:0 0 auto;width:34px;height:34px;border-radius:10px;background:var(--t);
+    display:grid;place-items:center;font-size:17px;line-height:1;
+  }
+  .opt .txt{flex:1;min-width:0}
+  .opt .txt b{display:block;font-size:13.5px;font-weight:800;line-height:1.45;letter-spacing:-.03em;color:#2C241D}
+  .opt .txt small{display:block;margin-top:4px;font-size:11px;line-height:1.4;color:#9A8B7C;font-weight:600;letter-spacing:-.02em}
+  .q-foot{margin:6px 0 0;text-align:center;font-size:10.5px;color:#B3A496}
+
+  /* ---------- 결과 화면 ---------- */
+  .shared-tag{
+    display:inline-flex;align-items:center;gap:5px;margin:12px 0 0;align-self:flex-start;
+    font-size:10.5px;font-weight:800;color:var(--d);background:var(--t);
+    border-radius:99px;padding:5px 11px;
+  }
+  .quote{
+    margin:14px 0 0;font-size:13.5px;font-weight:800;color:var(--d);letter-spacing:-.03em;line-height:1.5;
+  }
+  .tags{display:flex;flex-wrap:wrap;gap:5px;margin:8px 0 0}
+  .tags span{
+    font-size:10px;font-weight:700;color:#7C6E61;background:#fff;border-radius:99px;
+    padding:4px 9px;letter-spacing:-.01em;box-shadow:0 1px 3px rgba(96,58,25,.05);
+  }
+  .sub-head{display:flex;align-items:baseline;justify-content:space-between;gap:8px;margin:20px 0 8px}
+  .sub-head h3{margin:0;font-size:13.5px;font-weight:900;letter-spacing:-.03em;color:var(--ink)}
+  .sub-head h3 i{font-style:normal;color:var(--h)}
+  .sub-head span{font-size:9.5px;font-weight:700;color:#B3A496}
+  .switches{display:grid;grid-template-columns:repeat(4,1fr);gap:5px}
+  .switches span{
+    text-align:center;font-size:11px;font-weight:800;color:var(--d);background:#fff;
+    border-radius:10px;padding:7px 2px 8px;line-height:1.25;letter-spacing:-.03em;
+    box-shadow:0 2px 6px rgba(96,58,25,.05);
+  }
+  .switches span small{display:block;font-size:8.5px;font-weight:700;color:#B0A192;letter-spacing:0;margin-bottom:2px}
+  .match{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  .m-card{background:#fff;border-radius:13px;padding:10px;box-shadow:0 3px 10px rgba(96,58,25,.06)}
+  .m-card .top{display:flex;align-items:center;gap:6px}
+  .m-card .av{width:34px;height:34px;border-radius:9px;background:#FBF4EC;display:grid;place-items:center;overflow:hidden}
+  .m-card .av svg{width:100%;height:100%}
+  .m-card small{display:block;font-size:9px;font-weight:800;letter-spacing:.02em;color:var(--h)}
+  .m-card.bad small{color:#D9503C}
+  .m-card b{display:block;font-size:11.5px;font-weight:900;letter-spacing:-.03em;color:var(--ink);line-height:1.3}
+  .m-card p{margin:6px 0 0;font-size:10.5px;line-height:1.45;color:#7E7064;font-weight:500;letter-spacing:-.02em}
+
+  /* 저장/공유 */
+  .save-block{margin:18px 0 0}
+  .save-lead{margin:0 0 9px;text-align:center;font-size:10px;font-weight:800;letter-spacing:.1em;color:#B3A496}
+  .btn-accent{
+    display:flex;align-items:center;justify-content:center;gap:7px;width:100%;height:54px;
+    border:0;border-radius:13px;background:var(--a);color:#fff;font:inherit;font-size:15px;font-weight:900;
+    letter-spacing:-.02em;cursor:pointer;box-shadow:0 10px 20px rgba(200,100,40,.2);
+  }
+  .btn-accent:active{transform:scale(.99)}
+  .btn-ghost{
+    display:flex;align-items:center;justify-content:center;gap:6px;width:100%;height:50px;margin-top:8px;
+    border:1.6px solid rgba(0,0,0,.08);border-radius:13px;background:#fff;color:#4A3D33;
+    font:inherit;font-size:13.5px;font-weight:800;letter-spacing:-.02em;cursor:pointer;
+  }
+  .btn-ghost:active{transform:scale(.99);background:#FCF7F2}
+
+  /* 선물 */
+  .gift{margin:20px 0 0}
+  .gift .ghead{display:flex;align-items:center;gap:6px;margin:0 0 8px}
+  .gift .ghead h3{margin:0;font-size:13.5px;font-weight:900;letter-spacing:-.03em}
+  .gift .ghead i{font-style:normal;color:var(--h)}
+  .gcard{
+    background:#fff;border-radius:16px;padding:14px;box-shadow:0 10px 24px rgba(96,58,25,.09);
+    border-top:4px solid var(--a);
+  }
+  .gcard .row{display:flex;align-items:center;justify-content:space-between;gap:8px}
+  .gtier{font-size:10px;font-weight:900;letter-spacing:.02em;padding:4px 8px;border-radius:6px;background:var(--t);color:var(--d)}
+  .gband{font-size:10.5px;font-weight:800;color:#A2937F}
+  .gcard h4{margin:10px 0 0;font-size:15px;line-height:1.4;font-weight:900;letter-spacing:-.03em;color:var(--ink)}
+  .gcard .price{margin:3px 0 0;font-size:10.5px;color:#A2937F;font-weight:600}
+  .gcard .why{margin:8px 0 0;font-size:11.5px;line-height:1.55;color:#6E6157;font-weight:500}
+  .gbuy{
+    display:flex;align-items:center;justify-content:center;gap:6px;margin-top:12px;height:46px;
+    border-radius:11px;background:var(--a);color:#fff;text-decoration:none;font-size:13px;font-weight:900;
+    letter-spacing:-.02em;
+  }
+  .gbuy:active{filter:brightness(.97)}
+  .promo{
+    display:block;margin:12px 0 0;padding:15px 16px;border-radius:16px;text-decoration:none;
+    background:linear-gradient(135deg,#22303B 0%,#33465A 100%);
+    color:#F6FAFF;box-shadow:0 10px 22px rgba(20,30,45,.18);
+    position:relative;overflow:hidden;
+  }
+  .promo::after{
+    content:"";position:absolute;right:-24px;top:-30px;width:110px;height:110px;border-radius:50%;
+    background:radial-gradient(circle,rgba(255,214,150,.28),rgba(255,214,150,0) 70%);
+  }
+  .promo .badge{
+    display:inline-block;padding:3px 8px;border-radius:99px;font-size:9.5px;font-weight:800;
+    background:rgba(255,214,150,.22);color:#FFDFAE;letter-spacing:.02em;
+  }
+  .promo strong{display:block;margin:8px 0 3px;font-size:14.5px;font-weight:900;letter-spacing:-.03em;color:#fff}
+  .promo small{display:block;font-size:11px;color:#C9D6E2;font-weight:600;letter-spacing:-.01em}
+
+  .disclosure{
+    margin:16px 0 0;padding:11px 12px;border:1px dashed #E2D3C4;border-radius:11px;
+    font-size:10px;line-height:1.65;color:#9C8D7F;background:rgba(255,255,255,.55);letter-spacing:-.01em;
+  }
+  .disclosure b{color:#7A6C5F;font-weight:800}
+  .again{
+    display:block;width:100%;margin:12px 0 0;height:46px;border:0;border-radius:12px;
+    background:rgba(255,255,255,.7);color:#6E6157;font:inherit;font-size:12.5px;font-weight:800;cursor:pointer;
+  }
+  .foot{margin:14px 0 0;text-align:center;font-size:10px;color:#B3A496;letter-spacing:.02em}
+  .foot b{color:var(--d);font-weight:800}
+
+  /* ---------- 토스트 & 시트 ---------- */
+  #toast{
+    position:fixed;left:50%;bottom:calc(env(safe-area-inset-bottom) + 24px);
+    transform:translate(-50%,16px);opacity:0;pointer-events:none;
+    background:#2C241D;color:#FFF7EF;font-size:12.5px;font-weight:700;
+    padding:11px 16px;border-radius:12px;box-shadow:0 14px 28px rgba(0,0,0,.24);
+    transition:opacity .22s ease,transform .22s ease;z-index:60;max-width:88vw;text-align:center;
+  }
+  #toast.show{opacity:1;transform:translate(-50%,0)}
+  .sheet{
+    position:fixed;inset:0;z-index:70;background:rgba(28,20,14,.72);
+    display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:20px;
+    -webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px);
+  }
+  .sheet[hidden]{display:none}
+  .sheet .sheet-hint{color:#FFF3E6;font-size:12px;font-weight:800;text-align:center;letter-spacing:-.01em}
+  .sheet .sheet-hint span{display:block;font-size:10.5px;font-weight:600;opacity:.75;margin-top:3px}
+  .sheet img{max-width:min(92vw,380px);max-height:66vh;border-radius:14px;box-shadow:0 20px 50px rgba(0,0,0,.4);background:#fff}
+  .sheet button{
+    border:0;border-radius:99px;background:#FFF3E6;color:#2C241D;font:inherit;font-size:12.5px;font-weight:800;
+    padding:10px 22px;cursor:pointer;
+  }
+  .sheet .dl{background:var(--a);color:#fff}
+
+  @media (prefers-reduced-motion:reduce){
+    *{animation:none!important;transition:none!important}
+  }
+</style>
+</head>
+<body>
+<div class="stage" id="app">
+  <noscript><p style="font:14px/1.6 sans-serif;color:#241E19;padding:24px 4px">연말 캐릭터 도감을 보려면 브라우저의 자바스크립트를 켜 주세요.</p></noscript>
+</div>
+<div id="toast" role="status" aria-live="polite"></div>
+<div class="sheet" id="sheet" hidden>
+  <p class="sheet-hint">꾹 눌러서 저장<span>이미지를 길게 누르면 사진에 저장할 수 있어요</span></p>
+  <img id="sheetImg" alt="도감 카드 이미지">
+  <div style="display:flex;gap:8px">
+    <a class="dl" id="sheetDl" style="text-decoration:none;display:inline-flex;align-items:center;border-radius:99px;padding:10px 20px;font-size:12.5px;font-weight:800;background:var(--a);color:#fff" download="yearend-dex.png">이미지 저장</a>
+    <button type="button" id="sheetClose">닫기</button>
+  </div>
+</div>
+
+<script>
+const AXES = [
+  { id:'ei', a:'out',     b:'in',      label:'에너지' },
+  { id:'ns', a:'imagine', b:'real',    label:'보는 눈' },
+  { id:'tf', a:'heart',   b:'head',    label:'판단' },
+  { id:'jp', a:'plan',    b:'spur',    label:'준비' }
+];
+const POLE_LABEL = {
+  out:'밖으로', in:'안으로',
+  imagine:'상상', real:'현실',
+  heart:'마음', head:'머리',
+  plan:'계획', spur:'즉흥'
+};
+
+/* ============================================================================
+   ★★★ ③ 16가지 연말 캐릭터 ★★★
+   - key  : 네 스위치 조합 (밖으로/안으로 · 상상/현실 · 마음/머리 · 계획/즉흥)
+   - best : 찰떡 궁합 / worst : 환장 궁합
+   - id   : 결과 링크(?result=id)에 쓰이는 값
+   ========================================================================== */
+const TYPES = [
+  {
+    id:'cat', key:'in-imagine-head-plan', emoji:'🐈‍⬛', name:'벽난로 계획표 고양이', short:'고양이',
+    tags:['#혼자만의완벽','#동선은이미','#말은아껴서'],
+    story:[
+      '연말 약속이 잡히면 제일 먼저 하는 일은 웃는 얼굴로 “좋지 뭐”라고 대답하는 거예요. 그리고 단톡방을 닫자마자 머릿속에서 조용히 시나리오를 짜기 시작하죠. 몇 시에 나갈지, 어느 길로 걸어야 덜 추울지, 어디서 끊고 들어와야 다음 날 안 피곤할지까지.',
+      '“난 다들 좋은 대로” 하는 무던한 사람으로 보이지만, 속은 이미 24일 저녁 동선이 다 그려져 있어요. 그런데 정작 그 계획을 아무한테도 말을 안 합니다. 먼저 꺼내면 내가 판을 짜는 사람이 되는 것 같아서요. 누가 “그날 어디 갈까?” 물어올 때까지 다 정해 놓고 모르는 척 눈치를 보고, 계획이 틀어지면 표정은 그대로인데 속에서 조용히 3초 멘탈이 나가 있어요.'
+    ],
+    quote:'“그날은 이미 다 짜 뒀어.”',
+    check:[
+      '단톡방에 “언제 볼래?” 뜨면 속으로 이미 날짜·식당·카페 동선 다 짜놨는데, 굳이 먼저 말 안 꺼내고 눈치 보며 기다림.',
+      '막상 나가기 1시간 전엔 “아 그냥 집에서 귤이나 까먹고 싶다”를 100번 생각함. 근데 나가면 제일 잘 놀고 2차 동선까지 은근히 리드함.',
+      '선물 고를 때 3년 전에 “이 브랜드 좋다”고 했던 말까지 기억해서 사 옴. 근데 건네면서 설명은 안 함.',
+      '파티에서 사람들 떠드는 동안 “얘네 몇 시에 헤어질 생각인가” 조용히 계산하고 있음.',
+      '집에 돌아와 그날 대화를 처음부터 다시 재생해 보는데, 세상에서 제일 재미없는 감독이 자기 자신임.'
+    ],
+    warning:'계획 틀어지는 걸 극혐해서 혼자 스트레스 받다가, 결국 “에라 모르겠다” 하고 침대 속으로 잠수 탈 확률 92%.',
+    best:{ id:'deer', line:'내 계획표에 없던 즐거움을 이 아이가 자꾸 채워 넣어요. 짜증 날 것 같은데 이상하게 좋아서 문제.' },
+    worst:{ id:'dog', line:'“일단 나와!” 한마디에 계획이 다 무너지는데, 이상하게 그날이 제일 기억에 남아요.' }
+  },
+  {
+    id:'owl', key:'in-imagine-head-spur', emoji:'🦉', name:'트리 밑 관찰자 부엉이', short:'부엉이',
+    tags:['#관찰이취미','#궁금하면못참음','#실행은내일'],
+    story:[
+      '파티에 도착하면 10초 안에 구석 자리랑 콘센트 위치를 찾아내요. 그 자리에서 사람들을 조용히 관찰하는 게 사실 제일 재밌습니다. 저 사람은 왜 저 선물을 골랐을까, 저 둘은 왜 저 자리에 앉았을까. 밖에 나와 있는데도 머릿속은 계속 회의 중이에요.',
+      '연말이 다가오면 머릿속에서는 이미 완벽한 12월을 세 번쯤 살아 봤어요. 트리도, 케이크도, 새해 계획도. 그런데 실제로 벌어지는 건 그중 한 개 정도고 나머지는 “다음 주에 하지 뭐”로 조용히 밀려납니다. 사람들은 그런 나를 무던하다고 생각하는데, 이 자리에서 머릿속이 제일 시끄러운 사람이 바로 나예요.'
+    ],
+    quote:'“그건 왜 그런 거지?”',
+    check:[
+      '단톡방에서 다들 메뉴 고를 때 “쟤는 원래 이거 안 먹는데” 하면서 조용히 관찰만 함.',
+      '약속 장소에 10분 일찍 도착해서 근처를 한 바퀴 돌고, 다들 오면 이미 다 파악한 얼굴로 앉아 있음.',
+      '선물은 일주일째 장바구니에 담아 두고, 결제 버튼 앞에서 “이게 최선인가”를 계속 고민 중.',
+      '파티 한 시간쯤 지나면 머릿속으로는 이미 집에 가서 뭐 할지 시뮬레이션 돌리고 있음.',
+      '집에 와서 갑자기 “아까 그 말 재밌었는데 왜 안 했지” 하고 혼자 웃음.'
+    ],
+    warning:'새해 계획을 세우는 데 세 시간을 쓰고, 정작 1월 1일엔 그 계획을 한 번도 안 펼쳐 봄. 매년 12월에 반복되는 의식임.',
+    best:{ id:'eagle', line:'생각만 하던 걸 이 사람이 “그럼 지금 하자”로 바꿔 줘요. 세상에 존재해야 하는 조합.' },
+    worst:{ id:'squirrel', line:'다 같이 준비하는 분위기가 제일 어색한데, 덕분에 제일 많이 웃는 이상한 사이.' }
+  },
+  {
+    id:'eagle', key:'out-imagine-head-plan', emoji:'🦅', name:'연말 작전 지휘관 독수리', short:'독수리',
+    tags:['#모임총괄','#결정은빠르게','#일단정리부터'],
+    story:[
+      '연말 모임이 잡히면 제일 먼저 단톡방을 여는 사람이 나예요. “몇 명? 예산? 어디쯤? 언제까지?”를 3분 안에 정리해서 올리고, 의견이 갈리면 3초 세고 “그럼 이렇게 하죠”를 칩니다. 예약, 인원, 이동 수단까지 한 번에 끝내고 나면 속이 시원해요.',
+      '사람들은 나를 유능하다고 하는데, 사실은 “내가 안 하면 아무도 안 한다”는 걸 알아서 그런 거예요. 그래서 퇴근하고 혼자 캘린더 정리하면서 조용히 위로받습니다. 정작 나는 아무한테도 “나 좀 도와줘”를 못 하고, 도와주겠다는 말이 나오면 “괜찮아”가 먼저 튀어나와요.'
+    ],
+    quote:'“그럼 내가 예약할게.”',
+    check:[
+      '모임 공지가 뜨면 3분 안에 인원·예산·장소·시간을 정리해서 올림. 이건 병이 아니라 생존 본능.',
+      '의견이 갈리면 마음속으로 3초 세고, 그다음엔 이미 “그럼 이렇게 하죠”를 치고 있음.',
+      '선물도 “얘는 이거, 얘는 이거” 머릿속에 표를 만들고, 예산 초과한 사람 한 명은 조용히 혼자 커버함.',
+      '파티에서 일이 안 굴러가면 웃으면서 손이 먼저 나감. “고마워” 소리가 나올 타이밍엔 이미 끝나 있음.',
+      '집에 돌아와 “오늘 내가 다 했다” 싶으면서도, 아무도 몰라줘서 조용히 서운함.'
+    ],
+    warning:'연말에 혼자 다 떠안고 “나 없으면 이 모임 안 굴러가” 하다가, 진짜로 다들 나 없이 잘 노는 걸 보고 혼자 충격받음.',
+    best:{ id:'owl', line:'깊이 생각하던 아이디어를 이 사람이 현실로 옮겨 줘요. 말 안 해도 통하는 사이.' },
+    worst:{ id:'seal', line:'“그냥 흐르는 대로”가 세상에서 제일 어려운데, 그 여유가 사실 조금 부러워요.' }
+  },
+  {
+    id:'fox', key:'out-imagine-head-spur', emoji:'🦊', name:'아이디어 폭격 여우', short:'여우',
+    tags:['#아이디어부자','#즉흥실행','#재미가우선'],
+    story:[
+      '선물 코너에만 서면 머릿속에서 아이디어가 열 개씩 튀어나와요. 남들이 상상 못 한 걸 해 보고 싶고, 재미없으면 금방 흥미를 잃죠. 계획은 반쯤만 세우고 나머지는 그 자리에서 만드는데, 결과는 이상하게 사람들을 웃게 합니다.',
+      '사람들은 나를 그냥 재밌는 사람이라고 생각하는데, 사실은 단톡방에 “우리 이거 하자” 하고 링크 세 개를 던지고 다음 날 아무도 안 물어보면 혼자 조용히 접는 사람이에요. 세상에서 제일 빠르게 시작하고 제일 조용히 접는 사람. 근데 또 뭔가 재밌는 게 보이면 그 자리에서 다시 달려갑니다.'
+    ],
+    quote:'“이거 진짜 재밌을 것 같지 않아?”',
+    check:[
+      '아이디어가 10개 튀어나오는데, 그중 8개는 “이건 좀 오버인가” 싶어서 조용히 지움.',
+      '약속 30분 전에 “오늘 다른 데 가면 안 되나” 생각하고, 결국 가서 제일 재밌게 놈.',
+      '남이 선물 포장을 뜯자마자 “아 이거 활용법 다섯 개 있는데” 하고 설명 시작함. 받은 사람이 제일 당황.',
+      '단톡방에 갑자기 새 주제를 던지고, 반응이 없으면 5분 뒤에 혼자 다른 얘기로 넘어감.',
+      '집에 와서 “아까 그거 진짜 웃겼는데” 하고 혼자 다시 웃다가, 그거 또 말할 사람이 없어서 아쉬움.'
+    ],
+    warning:'12월에 벌여 놓은 일이 여섯 개인데 완료된 건 두 개. 31일 밤에 “원래 내년 계획이었어”라고 합리화하는 속도가 세계 최고 수준.',
+    best:{ id:'swan', line:'내 아이디어를 이 사람이 조용히 예쁘게 마무리해 줘요. 혼자면 절대 못 끝내는 걸 같이 하면 됨.' },
+    worst:{ id:'penguin', line:'묵묵히 챙기는 속도와는 영 안 맞는데, 결국 서로한테 배우는 게 제일 많은 사이.' }
+  },
+  {
+    id:'swan', key:'in-imagine-heart-plan', emoji:'🦢', name:'조용한 등불 백조', short:'백조',
+    tags:['#마음읽기','#조용한관찰','#혼자정리시간'],
+    story:[
+      '사람들 사이에서 웃고 있어도 머릿속은 계속 다른 사람 마음을 읽고 있어요. “저 사람 오늘 좀 조용한데” 같은 걸 제일 먼저 알아채고, 그 한마디가 계속 마음에 걸립니다. 모임이 끝나면 혼자 정리하는 시간이 필요하고, 그 시간에 그날의 의미를 다시 곱씹어요.',
+      '차분하고 다정한 사람으로 보이지만, 사실 머릿속에는 사람마다의 설명서가 있어요. 이 사람한테는 이렇게 말해야 하고, 저 사람은 저 자리가 불편할 거고. 그 설명서를 다 들고 다니다 보니, 정작 내가 뭘 원하는지는 잘 모르겠어요.'
+    ],
+    quote:'“괜찮아? 오늘 좀 힘들어 보여서.”',
+    check:[
+      '단톡방에서 다들 “ㅋㅋㅋㅋ” 칠 때, 마지막에 온 사람 말투가 달라진 걸 혼자 눈치챔.',
+      '약속 잡을 때 “얘는 조용한 데 싫어하니까” “얘는 2차 부담스러우니까” 다 계산해서 조용히 위치를 정함.',
+      '선물은 예쁜 것보다 “이걸 받았을 때 저 사람 표정”을 상상하며 고름. 그래서 고르는 데 3주 걸림.',
+      '파티 중간에 화장실 간다고 하고 5분 동안 세면대 앞에서 숨 고르고 옴.',
+      '집에 돌아와서 한 명씩 어땠는지 떠올리다가, 정작 나는 어땠는지 기억이 안 남.'
+    ],
+    warning:'“괜찮아?”라고 물어봐 주는 사람이 제일 안 괜찮은 법인데, 올해도 아무도 안 물어봐서 조용히 서운해하고 있음. 물어봐 주세요.',
+    best:{ id:'fox', line:'이 사람의 재치가 내 조용한 마음을 자꾸 밝혀 줘요. 말 안 해도 웃게 되는 사이.' },
+    worst:{ id:'otter', line:'“일단 튀어!” 하는 이 사람이 부럽고 피곤한, 그런 사이.' }
+  },
+  {
+    id:'rabbit', key:'in-imagine-heart-spur', emoji:'🐇', name:'편지 쓰는 달빛 토끼', short:'토끼',
+    tags:['#감성과몰입','#편지러버','#계획은반쯤'],
+    story:[
+      '늘 웃고 다니는 걸로 보이지만, 사실 받은 선물보다 그날의 대화를 더 오래 기억해요. 연말이면 괜히 감성에 젖어 밀린 편지를 꺼내 쓰고, 다음 날 아침 그걸 발견하고 민망해하죠. 계획은 매번 세우지만 지키는 건 반쯤, 그래도 그 마음만은 진짜예요.',
+      '파티에서 재밌게 웃다가도 창밖을 보면 갑자기 “이 순간도 곧 지나가겠지” 싶어집니다. 그런 생각을 아무한테도 말 안 하고, 집에 와서 혼자 오래 곱씹어요. 다음 날엔 아무 일 없던 것처럼 또 웃고 있고요.'
+    ],
+    quote:'“이 마음 언젠가는 꼭 전해야지.”',
+    check:[
+      '12월 되면 몇 년 전 대화가 갑자기 떠올라서 혼자 감정이 올라옴. 그 사람은 그 일을 기억도 못 함.',
+      '단톡방에서 “언제 볼래?”를 여섯 번 읽고 답장은 “좋아~ 언제든!”이라고 씀. 그 사이에 다섯 가지 상상함.',
+      '선물 사면서 편지도 씀. 쓰고, 찢고, 다시 쓰고, 결국 짧은 한 줄만 넣음.',
+      '파티에서 웃다가도 창밖 보면서 갑자기 시무룩해짐. 아무도 그 타이밍을 모름.',
+      '집에 와서 사진 정리하다가, 오늘 찍힌 내가 생각보다 웃고 있어서 조금 놀람.'
+    ],
+    warning:'매년 “이번 연말엔 진짜 편지 보낼 거야” 하고 30일까지 미루다가, 결국 새해 인사로 바꿔 보내는 중. 편지지는 이미 세 장째 사 뒀음.',
+    best:{ id:'bear', line:'이 사람이 내 마음을 그대로 안아 줘요. 설명을 안 해도 알아주는 게 제일 좋음.' },
+    worst:{ id:'raccoon', line:'실속파인 이 사람과는 자꾸 어긋나는데, 그래서 더 신기한 조합.' }
+  },
+  {
+    id:'bear', key:'out-imagine-heart-plan', emoji:'🐻', name:'모두를 안는 곰', short:'곰',
+    tags:['#분위기리더','#다챙김','#내얘기는나중에'],
+    story:[
+      '연말에 제일 바쁜 사람이 나예요. 누가 어디서 누구랑 만나는지 다 기억하고, 빠진 사람이 있으면 먼저 연락하죠. 모두가 즐거우면 나도 좋아서, 이번 주에만 다섯 명한테 “그날 괜찮아?”를 물었어요.',
+      '그런데 정작 “너는 어때?”라는 말을 들으면 잠깐 멈칫합니다. 하고 싶은 게 없어서가 아니라, 그걸 말해 본 적이 없어서요. 그래서 늘 “난 다 좋아”로 끝나고, 집에 와서 혼자 생각해요. 오늘은 나도 뭐 하나 골라 봐야지, 하면서요.'
+    ],
+    quote:'“빠진 사람 없지? 다 챙겼어?”',
+    check:[
+      '머릿속에 “누가 어디서 누구랑 만나는지” 지도가 그려져 있고, 빠진 사람이 한 명 보임.',
+      '모임에서 누가 조용해지면 3초 안에 화제를 돌려서 그 사람 얘기를 꺼내 줌.',
+      '선물은 다섯 명분을 사 두고, 정작 내 선물은 아무도 내 취향을 몰라서 “아무거나”로 퉁쳐짐.',
+      '단톡방 분위기가 싸해지면 나만 눈치 보다가, 결국 먼저 웃긴 이모티콘 던짐.',
+      '집에 돌아와 “오늘 다들 즐거웠겠지” 확인하는데, 정작 나는 뭘 먹었는지 기억이 안 남.'
+    ],
+    warning:'“너는 뭐 받고 싶어?”라는 질문에 말문이 막혀서 “나? 난 다 좋아” 하고 넘김. 사실 갖고 싶은 거 세 개 있음.',
+    best:{ id:'rabbit', line:'이 사람의 섬세한 마음을 내가 제일 먼저 알아봐요. 서로를 안아 주는 사이.' },
+    worst:{ id:'hedgehog', line:'혼자 있고 싶어 하는 이 사람을 이해하려다 보면, 결국 존중하게 되는 사이.' }
+  },
+  {
+    id:'deer', key:'out-imagine-heart-spur', emoji:'🦌', name:'파티 여는 사슴', short:'사슴',
+    tags:['#연말텐션최고','#즉흥모임','#사진백장'],
+    story:[
+      '12월이 오면 발이 먼저 들떠요. 눈이 오면 사진부터 찍고, 사람이 모이면 음악부터 찾죠. 계획은 그때그때 만들지만 그 자리에서 제일 빛나는 사람이 나예요. 집에 돌아와 “오늘 진짜 좋았다”를 혼자 되감는 시간도 좋아해요.',
+      '문제는 그 기분이 너무 좋아서 다음 약속까지 그 자리에서 잡아 버린다는 거예요. 12월에 약속을 열두 개 잡아 놓고, 26일쯤 몸이 먼저 항복하죠. 그래도 “나는 약속이 없으면 불안한 사람”이라는 걸 매년 12월 말에야 알게 돼요.'
+    ],
+    quote:'“이런 날은 밖에 있어야 해!”',
+    check:[
+      '12월 1일부터 크리스마스 플레이리스트를 만들고 단톡방에 공유하는데, 반응은 셋이 읽음.',
+      '약속 잡을 때 “그냥 다 같이 보자”를 외치고, 실제로 사람 모이는 건 다른 누군가가 정리해 줌.',
+      '선물은 “이거 받으면 진짜 좋아하겠다” 싶어서 사고, 포장은 못 해서 편의점 봉투에 담음.',
+      '파티에서 사진을 200장 찍고, 정작 내 사진은 남이 찍어 준 세 장뿐임.',
+      '집에 돌아와 “다들 오늘 최고였지?” 하고 단톡방에 또 글을 씀. 새벽 넘어서까지.'
+    ],
+    warning:'열두 개 잡아 놓은 약속 때문에 연말이 끝나기도 전에 지쳐 있는데, 그 와중에 “1월에 다 같이 여행 가자”를 또 말함.',
+    best:{ id:'cat', line:'이 사람의 조용한 세계에 내가 웃음을 채워 넣어요. 계획표에 없던 하루가 제일 좋은 하루가 됨.' },
+    worst:{ id:'beaver', line:'체크리스트와는 템포가 정반대인데, 덕분에 일이 굴러가는 신기한 사이.' }
+  },
+  {
+    id:'beaver', key:'in-real-head-plan', emoji:'🦫', name:'체크리스트 비버', short:'비버',
+    tags:['#설명서부터','#미리준비','#어긋남없음'],
+    story:[
+      '트리를 세울 때도 설명서를 먼저 펼치는 사람이에요. 조명 줄이 엉키지 않게 미리 정리해 두고, 선물은 몇 주 전에 사서 포장까지 끝내 두죠. 화려하진 않아도, 내가 준비한 연말은 절대 어긋나지 않아요.',
+      '사람들은 나를 재미없는 사람이라고 생각할지도 몰라요. 근데 이건 재미없어서가 아니라, 미리 해 두면 그날 아무도 허둥대지 않으니까 하는 거예요. 다만 계획이 어긋나는 순간에는 표정이 굳고, 혼자 마음속으로 1부터 10까지 셉니다.'
+    ],
+    quote:'“작년에 이게 제일 편했어.”',
+    check:[
+      '선물 리스트를 메모장에 정리해 두고, 산 것부터 조용히 하나씩 지움.',
+      '단톡방에 “언제 볼래?” 뜨면 바로 가능한 날짜 세 개를 올림. 근데 아무도 바로 답을 안 해서 혼자 답답함.',
+      '파티 전날 장보기 목록을 만들고, 집에 있는 것까지 확인하고, 결국 필요 없는 것까지 사 옴.',
+      '남들이 와인을 사 온 걸 보면 “아 이건 내가 안 챙겼네” 하고 마음속에 적어 둠.',
+      '집에 돌아와 “다들 만족했나” 확인하고, 하나라도 아쉬운 게 있으면 다음엔 그것까지 준비함.'
+    ],
+    warning:'계획대로 안 되는 순간 속으로 1부터 10까지 세는데, 오늘은 이미 8까지 셈. 그래도 입 밖으로는 “괜찮아요”라는 말밖에 안 나옴.',
+    best:{ id:'dog', line:'이 사람의 즉흥 에너지가 내 계획에 생기를 더해요. 덕분에 안 질리는 연말이 됨.' },
+    worst:{ id:'deer', line:'“일단 나와”에 계획이 흔들리는데, 그날 찍은 사진이 제일 예뻐서 결국 못 뭐라 함.' }
+  },
+  {
+    id:'penguin', key:'in-real-heart-plan', emoji:'🐧', name:'조용히 챙기는 목도리 펭귄', short:'펭귄',
+    tags:['#말없는다정함','#준비된사람','#티안냄'],
+    story:[
+      '말은 많지 않지만 상대가 추울 때 목도리를 먼저 건네는 사람이에요. 기념일은 조용히 기억하고, 필요한 건 말없이 준비해 두죠. 내가 챙긴 걸 티 내지 않아서 가끔 고마움을 못 받지만, 한 번이라도 알아봐 주면 그걸로 오래 기분이 좋아요.',
+      '연말에는 특히 할 일이 많아요. 모임 날 날씨 확인하고, 못 먹는 사람 확인하고, 조용히 앉아 있을 사람 자리까지 생각해 둡니다. 다들 “센스 있다”고 하는데, 그 센스는 사실 밤에 혼자 미리 다 계산해 둔 거예요.'
+    ],
+    quote:'“이거, 그냥 있어 봐.”',
+    check:[
+      '모임 날 날씨부터 확인하고, “추울 텐데” 하면서 핫팩 두 개를 가방에 넣어 감.',
+      '다들 메뉴 고를 때 조용히 있었지만, 사실 “얘는 이거 못 먹어”를 기억해서 그 메뉴는 안 시킴.',
+      '선물은 상대가 예전에 “이거 있으면 좋겠다”고 한 말을 기억해 두었다가 그걸 삼.',
+      '파티에서 빈 잔을 조용히 치우고, 다들 사진 찍을 때 뒤에서 웃고 있음.',
+      '집에 와서 “다들 즐거웠나” 확인하고, 아무도 뭐라고 안 했지만 혼자 뿌듯함.'
+    ],
+    warning:'챙긴 걸 아무도 모르면 조금 서운한데, 그 서운함을 말하는 법을 몰라서 혼자 삭힘. 올해는 한 번만 말해 보기로.',
+    best:{ id:'otter', line:'이 사람의 밝은 에너지가 내 조용한 하루를 반짝이게 해요. 나를 웃게 하는 몇 안 되는 사람.' },
+    worst:{ id:'fox', line:'계획이 자꾸 바뀌어서 힘든데, 덕분에 안 가 봤던 데를 가게 되는 사이.' }
+  },
+  {
+    id:'raccoon', key:'out-real-head-plan', emoji:'🦝', name:'일정 지키는 반장 너구리', short:'너구리',
+    tags:['#일정관리','#먼저연락','#모임의기둥'],
+    story:[
+      '연말 약속은 캘린더에 색깔별로 정리해 두는 사람이에요. 늦는 사람이 있으면 먼저 전화하고, 계산서 앞에서도 자연스럽게 정리하죠. “정 없다”는 말을 듣지만, 나 덕분에 모임이 한 번도 엉망이 된 적이 없어요.',
+      '그런데 가끔은 나도 그냥 놓고 싶어요. “이번엔 다들 알아서 하겠지” 하고 손을 떼 봤는데, 결국 다시 나한테 다 돌아와 있어요. 그게 조금 억울하면서도, 사실은 마음이 편합니다.'
+    ],
+    quote:'“몇 시에 어디서 보기로 했지?”',
+    check:[
+      '약속 30분 전에 “다들 출발했나” 확인하고, 늦는 사람한테는 이미 전화를 걸고 있음.',
+      '단톡방 공지가 흐지부지되면 마지막에 정리해서 다시 올림. 안 하면 하루 종일 신경 쓰임.',
+      '계산서 앞에서 자연스럽게 카드를 꺼내고, 뒤에서 정확히 나눠 계산함.',
+      '정해진 시간이 지나면 “이제 슬슬”을 세 번쯤 말하는데 아무도 안 움직여서 혼자 답답함.',
+      '집에 돌아와 오늘 쓴 돈과 내일 할 일을 정리하고 나서야 겨우 잠이 옴.'
+    ],
+    warning:'“이번엔 다들 알아서 하겠지”를 연말에 세 번 시도했다가 세 번 다 실패하고, 결국 다시 총무가 됨. 반장은 운명인가 봐요.',
+    best:{ id:'hedgehog', line:'내가 판을 깔아 두면 이 사람이 조용히 완성해 줘요. 말이 필요 없는 최고의 파트너.' },
+    worst:{ id:'rabbit', line:'“그냥 걸어 보자”가 제일 답답한데, 가끔은 그게 제일 좋은 날이 됨.' }
+  },
+  {
+    id:'squirrel', key:'out-real-heart-plan', emoji:'🐿️', name:'쿠키 굽는 다람쥐', short:'다람쥐',
+    tags:['#손맛나눔','#분위기따뜻','#내몫은마지막'],
+    story:[
+      '연말이면 손에 뭐라도 들고 사람을 만나요. 쿠키를 굽고, 선물을 나눠 주고, 사진을 단톡방에 올리죠. 준비하는 과정이 즐거워서 남는 건 별로 없어도 마음은 가득해요.',
+      '다만 정작 내 몫은 늘 맨 마지막이에요. 다들 뭐 받고 싶은지 다섯 개는 아는데, 나는 “아무거나”라고 말해 왔다는 걸 문득 깨달을 때가 있습니다. 그래도 다음 날이면 또 포장지 사러 갑니다.'
+    ],
+    quote:'“이거 내가 만든 거야, 하나 먹어 봐.”',
+    check:[
+      '12월이면 “이번엔 뭘 만들어 나눠 주지”부터 생각하고, 이미 포장지까지 장바구니에 담아 둠.',
+      '단톡방에서 누가 “선물 뭐 사지” 하면 후기 링크랑 가격까지 다 찾아서 보내 줌.',
+      '파티에 가면서 손에 뭔가 들고 가야 마음이 편해서, 봉투 두 개를 들고 감.',
+      '다들 사진 찍을 때 “나도!” 하고 들어가는데, 결국 내가 먼저 나와서 접시 정리함.',
+      '집에 돌아와 “다들 맛있게 먹었으려나” 하고 단톡방 사진을 다시 봄.'
+    ],
+    warning:'준 쿠키는 다 기억나는데 받은 건 잘 기억이 안 남. 올해는 “나도 받고 싶은 거”를 한 번은 말해 보기로.',
+    best:{ id:'seal', line:'내 손길이 이 사람의 느긋한 하루를 따뜻하게 채워요. 조용한데 든든한 사이.' },
+    worst:{ id:'owl', line:'혼자 생각에 잠긴 이 사람이 답답한데, 그 깊이가 자꾸 궁금한 사이.' }
+  },
+  {
+    id:'hedgehog', key:'in-real-head-spur', emoji:'🦔', name:'전구 고치는 고슴도치', short:'고슴도치',
+    tags:['#손으로말함','#조용한해결사','#설명서안읽음'],
+    story:[
+      '말없이 트리 전구를 갈아 끼우고, 고장 난 오르골을 혼자 고쳐 놓는 사람이에요. 설명서는 안 읽지만 손은 빠르고, 계획은 안 세우지만 결과는 깔끔하죠. 다들 떠들 때 조용히 뭔가를 완성해 두는 게 내 방식이에요.',
+      '그런데 그걸 티 내지 않으니까, 아무도 내가 뭘 했는지 모를 때가 많아요. “어? 이거 언제 고쳤어?” 하면 “방금”이라고 짧게 답하고 끝. 사실 그 한마디가 듣기 좋아서 또 뭔가를 고치고 있습니다.'
+    ],
+    quote:'“어? 이거 되네.”',
+    check:[
+      '트리 전구가 하나 꺼지면 설명서부터 찾는 게 아니라 일단 만져 봄. 그리고 대부분 고쳐짐.',
+      '단톡방에서 다들 계획 얘기할 때 조용히 있다가, 결정 나면 그때 딱 맞춰 나타남.',
+      '선물은 “이거 실용적이네” 하고 3분 만에 사고, 포장이 없어서 신문지로 싸 감.',
+      '사람들 노는 동안 고장 난 오르골을 조용히 고쳐 놓고 아무한테도 말 안 함.',
+      '집에 돌아와 손 씻고 바로 다음 할 일 함. “오늘 어땠어” 물으면 “재밌었지” 세 글자.'
+    ],
+    warning:'할 건 다 해 놓고 정작 “즐거웠다”는 말은 한 번도 안 함. 그래서 다들 내가 재미없었던 줄 앎.',
+    best:{ id:'raccoon', line:'이 사람이 판을 깔아 주면 나는 조용히 완성하기만 하면 돼요. 편한 사이.' },
+    worst:{ id:'bear', line:'다 같이 어울리자는 게 부담스러운데, 그 온기가 싫지만은 않은 사이.' }
+  },
+  {
+    id:'seal', key:'in-real-heart-spur', emoji:'🦭', name:'눈 위의 감성 물범', short:'물범',
+    tags:['#느긋한감성','#장면수집','#마이페이스'],
+    story:[
+      '연말 계획을 세우다 지쳐서 결국 눈을 보러 나가는 사람이에요. 예쁜 걸 보면 사진을 찍고, 마음이 움직이면 그 자리에 오래 머물죠. 남들보다 느리지만, 내가 담아 둔 장면은 이상하게 오래 기억에 남아요.',
+      '그 장면들을 굳이 자랑하진 않아요. 단톡방에 올리는 건 재밌는 것뿐이고, 진짜 좋았던 사진은 혼자 보관해요. 그래서 다들 내가 조용한 사람인 줄 알지만, 머릿속에는 올해 제일 예쁜 장면이 열 개쯤 저장돼 있어요.'
+    ],
+    quote:'“이거 진짜 예쁘다… 좀 더 있을래.”',
+    check:[
+      '눈이 오면 사진부터 찍고, 그 사진을 하루 뒤에 혼자 다시 봄. 그리고 조용히 좋아함.',
+      '단톡방에서 “언제 볼래?”에 답장을 세 번 고쳐 씀. “좋아” “좋아~” “좋아!!” 사이에서 고민.',
+      '선물 가게에서 30분째 서 있는데 아직 아무것도 안 골랐고, 대신 예쁜 포장지를 골랐음.',
+      '파티에서 갑자기 창밖을 보고, 아무도 안 보는 순간을 혼자 찍어 둠.',
+      '집에 와서 사진을 정리하다가, 그중 한 장에서 마음이 멈춤. 그 사진은 아무한테도 안 보여 줌.'
+    ],
+    warning:'“이번 연말엔 계획 좀 세워 보자” 했는데, 계획 세우다 지쳐서 눈 구경 나갔음. 그래도 그게 제일 좋았음.',
+    best:{ id:'squirrel', line:'이 사람의 손길이 내 하루에 따뜻한 온도를 더해요. 아무것도 안 해도 채워지는 사이.' },
+    worst:{ id:'eagle', line:'“빨리 가자”에 자꾸 밀리는데, 그 속도 덕에 이상한 데까지 가 보게 되는 사이.' }
+  },
+  {
+    id:'otter', key:'out-real-head-spur', emoji:'🦦', name:'눈밭 스노보드 수달', short:'수달',
+    tags:['#몸이먼저','#2차전문','#즐기면됨'],
+    story:[
+      '계획은 안 세우지만 몸은 먼저 나가 있어요. 눈만 오면 장갑부터 찾고, 모임이 끝나면 2차를 찾죠. 손에 잡히는 대로 즐기는 편이라 준비물은 늘 부족하지만, 그 자리에서 제일 재밌는 사람은 나예요.',
+      '준비를 안 해서 생기는 일도 많아요. 장갑 빌리고, 핫팩 받고, 계산은 남이 해 주고. 미안한 마음은 진짜인데 “다음엔 챙길게”를 세 번쯤 말하고도 또 안 챙겨요. 대신 그 자리에서 제일 먼저 웃고, 제일 오래 남아 있어요.'
+    ],
+    quote:'“일단 나가서 생각하자!”',
+    check:[
+      '단톡방에 “눈 왔다”가 뜨면 답장보다 장갑 찾는 손이 먼저 움직임.',
+      '약속 장소에 제일 먼저 도착해서 근처 제일 맛있는 집을 이미 찾아 둠.',
+      '선물은 고민하다가 “이거 재밌잖아” 하고 사고, 받는 사람이 어떻게 쓸지는 안 생각함.',
+      '파티가 끝나면 “2차 가자”를 제일 먼저 말하고, 실제로 제일 오래 남음.',
+      '집에 돌아와 그날 제일 웃겼던 장면을 떠올리고, 혼자 웃다가 바로 잠듦.'
+    ],
+    warning:'장갑은 빌리고 핫팩은 받고, 집에 와서 “진짜 다음엔 챙긴다”고 다짐함. 그 다짐이 벌써 세 번째.',
+    best:{ id:'penguin', line:'이 사람이 내 하루를 조용히 정리해 줘요. 나는 웃기고 이 사람은 챙기고, 딱 맞는 사이.' },
+    worst:{ id:'swan', line:'속마음을 못 읽어서 답답한데, 그 신비로움이 자꾸 끌리는 사이.' }
+  },
+  {
+    id:'dog', key:'out-real-heart-spur', emoji:'🐶', name:'무대 찾는 반짝이 강아지', short:'강아지',
+    tags:['#인생은한컷','#분위기충전기','#집에선조용'],
+    story:[
+      '연말이면 사진 찍힐 준비부터 해요. 어디서든 분위기를 띄우고, 사람들 웃는 얼굴을 보면 에너지가 충전되죠. 계획은 그날그날이지만, 내가 있는 자리는 유난히 밝아요.',
+      '그런데 집에 돌아오면 갑자기 조용해져요. 낮에 그렇게 떠들었던 사람이 맞나 싶을 만큼. 그 조용함이 조금 무서워서 낮에 찍은 영상을 다시 돌려 보고, 다음 약속을 하나 더 잡아 두고 나서야 마음이 놓여요.'
+    ],
+    quote:'“여기 봐! 한 장만 더!”',
+    check:[
+      '12월 되면 “올해 크리스마스는 어디서 사진 찍지”부터 검색하고, 옷도 거기 맞춰 고름.',
+      '단톡방이 조용하면 웃긴 짤 세 개를 먼저 던져서 분위기를 살림.',
+      '선물 사러 갔다가 나한테 줄 것도 사서 두 봉지를 들고 나옴.',
+      '파티에서 “여기 봐!”를 열 번 외치고, 정작 내 사진은 남이 찍어 준 두 장뿐임.',
+      '집에 돌아와 불 끄고 누우면, 낮에 찍은 영상을 다시 돌려 보며 혼자 씨익 웃음.'
+    ],
+    warning:'사진 500장을 찍고 연말이 끝나면 그중 한 장도 못 고르고 있음. 그리고 1월에 또 찍으러 감.',
+    best:{ id:'beaver', line:'이 사람이 내 즉흥을 받아 줘요. 계획과 텐션의 완벽한 균형.' },
+    worst:{ id:'cat', line:'계획표 앞에서 눈빛이 무서운데, 그게 제일 신경 쓰이는 사이.' }
+  }
+];
+
+/* ============================================================================
+   ★★★ ④ 12문항 (축마다 3문항, 2지선다) ★★★
+   - axis : ei / ns / tf / jp
+   - p    : 고른 쪽 스위치
+   ========================================================================== */
+const QUESTIONS = [
+  {
+    axis:'ei',
+    q:'금요일 밤, 연말 모임 초대가 두 개나 왔어요.',
+    hint:'둘 다 못 가면 아쉬운 사람들이에요. 나는?',
+    opts:[
+      { e:'📱', t:'일단 둘 다 간다, 2차까지 가면 어차피 다 만난다', s:'이 시즌은 짧으니까', p:'out' },
+      { e:'🛋️', t:'하나만 고르고 다음 날은 집에서 충전한다', s:'사람 만나면 기운을 많이 씀', p:'in' }
+    ]
+  },
+  {
+    axis:'ns',
+    q:'크리스마스 트리 앞에 앉았어요. 머릿속에 먼저 드는 건?',
+    hint:'장식 상자를 열기 직전의 생각.',
+    opts:[
+      { e:'💭', t:'올해는 무슨 컨셉으로 갈까, 상상부터 한다', s:'분위기부터 정해야 마음이 놓여', p:'imagine' },
+      { e:'📦', t:'작년에 뭐가 어디 있었는지 떠올리며 배치부터', s:'있는 걸로 제일 예쁘게', p:'real' }
+    ]
+  },
+  {
+    axis:'tf',
+    q:'파티 준비 중 친구가 음료를 쏟았어요. 입에서 먼저 나오는 말은?',
+    hint:'0.5초 안에 튀어나오는 말.',
+    opts:[
+      { e:'🧻', t:'“괜찮아? 옷 안 묻었어?”', s:'사람이 먼저 눈에 들어옴', p:'heart' },
+      { e:'🧠', t:'“일단 휴지 어디 있어? 이거 먼저 옮기자”', s:'상황부터 정리해야 마음이 편함', p:'head' }
+    ]
+  },
+  {
+    axis:'jp',
+    q:'크리스마스 이브 일주일 전, 나는?',
+    hint:'솔직하게.',
+    opts:[
+      { e:'🗓️', t:'시간·메뉴·이동 동선까지 이미 메모에 정리돼 있음', s:'그날은 그냥 즐기면 됨', p:'plan' },
+      { e:'🎲', t:'“그날 기분 봐서” 하고 아직 아무것도 안 정함', s:'계획이 있으면 재미가 없어', p:'spur' }
+    ]
+  },
+  {
+    axis:'ei',
+    q:'파티에서 처음 보는 사람과 눈이 마주쳤어요.',
+    hint:'어색한 그 1초, 나는?',
+    opts:[
+      { e:'🙂', t:'웃고 살짝 시선을 돌린다', s:'먼저 나서는 건 아직 부담', p:'in' },
+      { e:'🤝', t:'먼저 다가가서 이름부터 묻는다', s:'아는 사람이 한 명이라도 늘면 좋으니까', p:'out' }
+    ]
+  },
+  {
+    axis:'tf',
+    q:'친구가 “내가 산 선물 별로였대”라고 털어놨어요.',
+    hint:'답장을 쓰는 지금.',
+    opts:[
+      { e:'🔍', t:'“뭐라고 했는데? 다음엔 이렇게 해 보자”', s:'원인을 알아야 다음이 편해', p:'head' },
+      { e:'🫂', t:'“그 말 들었으면 속상했겠다” 하고 다독인다', s:'기분부터 달래 주고 싶어', p:'heart' }
+    ]
+  },
+  {
+    axis:'ns',
+    q:'선물 고를 때 검색창에 제일 먼저 치는 말은?',
+    hint:'쇼핑몰 앱을 여는 순간.',
+    opts:[
+      { e:'💡', t:'그 사람이 요즘 빠져 있는 것. 검색어가 곧 그 사람', s:'“이걸 왜?” 싶어도 그게 그 사람', p:'imagine' },
+      { e:'⭐', t:'“선물 추천” “후기 좋은” “실패 없는”', s:'실패 없는 게 제일 중요', p:'real' }
+    ]
+  },
+  {
+    axis:'jp',
+    q:'연말 선물, 나는 언제 사 두나요?',
+    hint:'솔직하게.',
+    opts:[
+      { e:'🏃', t:'24일 당일, 사람 많은 매장에서 허둥지둥', s:'긴장감이 있어야 집중이 잘 돼', p:'spur' },
+      { e:'🎀', t:'11월에 사서 포장까지 끝내 두고 마음이 편함', s:'24일에 사람 많은 곳은 싫어', p:'plan' }
+    ]
+  },
+  {
+    axis:'ei',
+    q:'눈 온 토요일, 하루가 통째로 비었어요.',
+    hint:'아무 계획 없는 토요일 아침.',
+    opts:[
+      { e:'☎️', t:'단톡방에 “지금 나올 사람?”부터 던진다', s:'이런 날은 밖에 나가야 함', p:'out' },
+      { e:'🧦', t:'이불 속에서 밀린 드라마 정주행 결정', s:'혼자만의 하루가 제일 큰 선물', p:'in' }
+    ]
+  },
+  {
+    axis:'ns',
+    q:'불빛 가득한 12월 거리를 걸을 때 드는 생각은?',
+    hint:'이어폰 끼고 걷는 밤.',
+    opts:[
+      { e:'🌌', t:'“이 장면이 영화라면 무슨 색일까” 괜히 상상함', s:'괜히 이야기가 떠오름', p:'imagine' },
+      { e:'🎵', t:'“저 카페 음악 좋네, 다음에 와 봐야지”', s:'지금 보이는 것부터 기억함', p:'real' }
+    ]
+  },
+  {
+    axis:'tf',
+    q:'연말 인사 카톡, 나는 어떻게 써?',
+    hint:'보내기 버튼 직전의 문장.',
+    opts:[
+      { e:'💌', t:'올해 고마웠던 일을 하나씩 떠올려서 길게 쓴다', s:'이 기회에 꼭 말해 두고 싶어서', p:'heart' },
+      { e:'✅', t:'“메리 크리스마스! 내년에도 잘 부탁해” 깔끔하게', s:'핵심만 정확하게', p:'head' }
+    ]
+  },
+  {
+    axis:'jp',
+    q:'새해 첫날 아침, 눈뜨고 제일 먼저 하는 일은?',
+    hint:'1월 1일의 나.',
+    opts:[
+      { e:'📓', t:'올해 목표를 노트에 적고 1월 계획을 정리한다', s:'시작은 정리부터', p:'plan' },
+      { e:'🌊', t:'일단 나가서 뭐 할지 정한다', s:'계획보다 발이 먼저', p:'spur' }
+    ]
+  }
+];
+
+/* ============================================================================
+   ★★★ ⑤ 캐릭터별 추천 선물 3개 (16 × 3 = 48개) ★★★
+   - tier : small(1~2만 원대) / main(3~5만 원대) / special(5~10만 원대)
+   - url  : 쿠팡파트너스·쇼핑커넥트 링크 (비워 두면 네이버 쇼핑 검색)
+   - why  : 이 캐릭터와 어울리는 한 줄 이유
+   ========================================================================== */
+const TIERS = {
+  small:   { label:'부담 없는 소확행', sub:'1~2만 원대' },
+  main:    { label:'센스 만점 메인',   sub:'3~5만 원대' },
+  special: { label:'특별한 날 스페셜', sub:'5~10만 원대' }
+};
+
+const PRODUCTS = [
+  /* ── 🐈‍⬛ 벽난로 계획표 고양이 ───────────────────────── */
+  { type:'cat', tier:'small',  name:'가죽 A5 6공 바인더 만년 다이어리', band:'1~2만 원대', price:'1만 원대', url:'https://link.coupang.com/a/i7Blqw7E84',
+    why:'계획표 없이는 못 사는 고양이에게 1월 1일보다 반가운 가죽 바인더.' },
+  { type:'cat', tier:'main',   name:'우드 북스탠드 + 독서등 세트', band:'3~5만 원대', price:'3만 5천~4만 8천원', url:'',
+    why:'혼자 앉아 오래 있는 자리를 완성해 주는 선물이에요.' },
+  { type:'cat', tier:'special', name:'브랜드 디퓨저 (정품)', band:'5~10만 원대', price:'6만~9만 5천원', url:'',
+    why:'향까지 취향대로 고르는, 혼자만의 방을 위한 스페셜.' },
+
+  /* ── 🦉 트리 밑 관찰자 부엉이 ────────────────────────── */
+  { type:'owl', tier:'small',  name:'USB 무드등 1L 미니 가습기', band:'1~2만 원대', price:'1만 5,800원', url:'https://link.coupang.com/a/i7ChFAjhpk',
+    why:'밤에 혼자 생각 많아지는 부엉이의 책상 옆을 촉촉하고 은은하게 밝혀 줘요.' },
+  { type:'owl', tier:'main',   name:'교양 과학 도서 2권 세트', band:'3~5만 원대', price:'3만~4만 2천원', url:'',
+    why:'“왜 그럴까”가 많은 부엉이가 가장 좋아할 주제예요.' },
+  { type:'owl', tier:'special', name:'미니 천체망원경 (입문)', band:'5~10만 원대', price:'6만~9만원', url:'',
+    why:'밤하늘을 오래 들여다보는 사람에게는 이만한 선물이 없어요.' },
+
+  /* ── 🦅 연말 작전 지휘관 독수리 ──────────────────────── */
+  { type:'eagle', tier:'small',  name:'고속 보조배터리 10,000mAh', band:'1~2만 원대', price:'1만 7천~1만 9천원', url:'',
+    why:'하루에 약속 세 개를 소화하는 사람에게는 필수템.' },
+  { type:'eagle', tier:'main',   name:'신지모루 Qi2 3in1 무선충전 거치대', band:'3~5만 원대', price:'4만 1,900원', url:'https://link.coupang.com/a/i7BtJvF4GO',
+    why:'책상 위 동선까지 정리해 주는, 효율을 아는 사람의 선물.' },
+  { type:'eagle', tier:'special', name:'노이즈 캔슬링 이어폰 (보급형)', band:'5~10만 원대', price:'6만~9만 5천원', url:'',
+    why:'이동 시간도 일정의 일부인 사람에게 딱 맞아요.' },
+
+  /* ── 🦊 아이디어 폭격 여우 ───────────────────────────── */
+  { type:'fox', tier:'small',  name:'아이디어 문구 세트 (특이한 문구 5종)', band:'1~2만 원대', price:'1만~1만 6천원', url:'',
+    why:'쓸데없지만 재밌는 게 제일 좋은 여우에게.' },
+  { type:'fox', tier:'main',   name:'미니 턴테이블 블루투스 스피커', band:'3~5만 원대', price:'3만 4천원대', url:'https://link.coupang.com/a/i7BvgxWZbg',
+    why:'어디서든 분위기를 바꾸는 여우의 무기예요.' },
+  { type:'fox', tier:'special', name:'레트로 턴테이블 스피커 (엔트리)', band:'5~10만 원대', price:'6만 5천~9만 5천원', url:'',
+    why:'새로운 걸 좋아하는 사람의 방에 딱 어울려요.' },
+
+  /* ── 🦢 조용한 등불 백조 ─────────────────────────────── */
+  { type:'swan', tier:'small',  name:'향 좋은 핸드크림 기프트 세트', band:'1~2만 원대', price:'1만 2천~1만 8천원', url:'',
+    why:'말 대신 손끝으로 다정함을 전하는 사람에게.' },
+  { type:'swan', tier:'main',   name:'양키캔들 라지 + 캔들워머 세트', band:'3~5만 원대', price:'4만 6천원대', url:'https://link.coupang.com/a/i7BsmQXkvQ',
+    why:'혼자 마음을 정리하는 시간에 은은한 불빛을.' },
+  { type:'swan', tier:'special', name:'핸드메이드 다기 세트', band:'5~10만 원대', price:'6만~9만원', url:'',
+    why:'조용한 대화를 좋아하는 백조의 티타임을 완성해요.' },
+
+  /* ── 🌙 편지 쓰는 달빛 토끼 ───────────────────────────── */
+  { type:'rabbit', tier:'small',  name:'원목 포토 프레임 + 엽서 세트', band:'1~2만 원대', price:'8,900~1만 4천원', url:'',
+    why:'사진 한 장 넣어 두는 걸 좋아하는 토끼에게.' },
+  { type:'rabbit', tier:'main',   name:'스타벅스 SS 1호점 엘마 텀블러 473ml', band:'3~5만 원대', price:'4만 4,900원', url:'https://link.coupang.com/a/i7CiUESDCe',
+    why:'조용한 겨울 아침, 따뜻한 음료 한 잔을 오래 곁에 두는 감성.' },
+  { type:'rabbit', tier:'special', name:'만년필 + 편지지 세트', band:'5~10만 원대', price:'5만 5천~8만원', url:'',
+    why:'편지 쓰는 사람에게는 이보다 좋은 선물이 없어요.' },
+
+  /* ── 🐻 모두를 안는 곰 ──────────────────────────────── */
+  { type:'bear', tier:'small',  name:'오설록 와플 티타임 선물세트 (+쇼핑백)', band:'1~2만 원대', price:'1만 4,920원', url:'https://link.coupang.com/a/i7CgYQJKJU',
+    why:'모임에 들고 가면 다들 눈이 반짝이는, 쇼핑백까지 완비된 티타임 세트.' },
+  { type:'bear', tier:'main',   name:'홈파티 밀키트 4인', band:'3~5만 원대', price:'3만~4만 5천원', url:'',
+    why:'사람 부르는 게 취미인 곰의 냉장고에 딱.' },
+  { type:'bear', tier:'special', name:'치즈·하몽 파티 플래터 세트', band:'5~10만 원대', price:'5만 5천~9만원', url:'',
+    why:'상을 차릴 시간이 없는 날에도 파티가 됩니다.' },
+
+  /* ── 🦌 파티 여는 사슴 ──────────────────────────────── */
+  { type:'deer', tier:'small',  name:'코닥 일회용 플래시 카메라 FunSaver 27', band:'1~2만 원대', price:'2만 원대', url:'https://link.coupang.com/a/i7BpkwFIXY',
+    why:'순간을 바로 찍어 남기는 사슴에게는 필름 카메라가 제일 실용적이에요.' },
+  { type:'deer', tier:'main',   name:'레트로 블루투스 스피커', band:'3~5만 원대', price:'4만~4만 9천원', url:'',
+    why:'음악 트는 게 특기인 사슴의 파티 무기.' },
+  { type:'deer', tier:'special', name:'루지·눈썰매 2인 이용권', band:'5~10만 원대', price:'5만 5천~8만원', url:'',
+    why:'물건보다 그날의 하루를 선물하는 게 사슴답죠.' },
+
+  /* ── 🦫 체크리스트 비버 ─────────────────────────────── */
+  { type:'beaver', tier:'small',  name:'압축팩·정리 파우치 세트', band:'1~2만 원대', price:'9,900~1만 4천원', url:'',
+    why:'일단 정리하는 비버에게는 이게 제일 반가워요.' },
+  { type:'beaver', tier:'main',   name:'전동 드라이버 세트', band:'3~5만 원대', price:'3만 2천~4만 5천원', url:'',
+    why:'뭐든 직접 고치는 사람에게 딱 맞는 선물이에요.' },
+  { type:'beaver', tier:'special', name:'디올트 대용량 실내 디퓨저 750ml', band:'5~10만 원대', price:'6만 2천원', url:'https://link.coupang.com/a/i7BFPgTtJI',
+    why:'혼자 오래 앉아 있는 내 방과 책상 공간을 쾌적하고 좋은 향으로 채워 줘요.' },
+
+  /* ── 🐧 조용히 챙기는 목도리 펭귄 ───────────────────── */
+  { type:'penguin', tier:'small',  name:'온열 증기 안대 14매', band:'1~2만 원대', price:'9,900~1만 4천원', url:'',
+    why:'말없이 남을 챙기는 펭귄은 정작 자기 눈은 못 챙기니까.' },
+  { type:'penguin', tier:'main',   name:'접이식 파티션 발난로 히터', band:'3~5만 원대', price:'3만~4만 원대', url:'https://link.coupang.com/a/i7BCu2KhBA',
+    why:'누구보다 남을 챙기는 사람에게 건네는 발끝 온기.' },
+  { type:'penguin', tier:'special', name:'스파·온천 2인 이용권', band:'5~10만 원대', price:'6만~9만원', url:'',
+    why:'조용히 쉬는 시간이 가장 필요한 사람이에요.' },
+
+  /* ── 🦝 일정 지키는 반장 너구리 ─────────────────────── */
+  { type:'raccoon', tier:'small',  name:'3in1 멀티 충전 케이블', band:'1~2만 원대', price:'9,900~1만 2천원', url:'',
+    why:'약속 장소에서 늘 연락하는 사람에게 필수예요.' },
+  { type:'raccoon', tier:'main',   name:'스마트밴드 (보급형)', band:'3~5만 원대', price:'3만 9천~4만 9천원', url:'',
+    why:'일정 알림까지 챙기는 너구리의 든든한 파트너.' },
+  { type:'raccoon', tier:'special', name:'미니 빔프로젝터 (270도 회전)', band:'5~10만 원대', price:'9만 3,900원', url:'https://link.coupang.com/a/i7BG1S1ERM',
+    why:'모임을 계획하는 사람이 있으면 최고의 장비가 돼요.' },
+
+  /* ── 🐿️ 쿠키 굽는 다람쥐 ────────────────────────────── */
+  { type:'squirrel', tier:'small',  name:'페레로로쉐 콜렉션 9개입', band:'1만 원대 미만', price:'8,910원', url:'https://link.coupang.com/a/i7CoS8Ozm0',
+    why:'달달한 걸 나눠 주기 좋아하는 다람쥐에게 부담 없이 건네기 딱 좋은 초콜릿.' },
+  { type:'squirrel', tier:'main',   name:'수제 쿠키·스콘 세트', band:'3~5만 원대', price:'3만 2천~4만 5천원', url:'',
+    why:'이번엔 사 온 쿠키를 받아 보는 것도 좋아요.' },
+  { type:'squirrel', tier:'special', name:'미니 오븐 토스터', band:'5~10만 원대', price:'5만 5천~8만 5천원', url:'',
+    why:'굽는 사람의 손이 빨라지는, 실용 스페셜.' },
+
+  /* ── 🦔 전구 고치는 고슴도치 ────────────────────────── */
+  { type:'hedgehog', tier:'small',  name:'미니 공구 세트 (10종)', band:'1~2만 원대', price:'1만 2천~1만 8천원', url:'',
+    why:'뭐든 직접 고치는 고슴도치에게 딱 맞아요.' },
+  { type:'hedgehog', tier:'main',   name:'탐사 무선 전동 드라이버 세트', band:'2만 원대', price:'2만 7,060원', url:'https://link.coupang.com/a/i7CpuKHq20',
+    why:'손이 빠른 사람에게는 집 안 뭐든 뚝딱 고치는 무선 도구가 최고의 선물.' },
+  { type:'hedgehog', tier:'special', name:'미니 마사지건', band:'5~10만 원대', price:'6만 5천~9만 5천원', url:'',
+    why:'조용히 뭔가 만들다 굳은 어깨를 위한 선물이에요.' },
+
+  /* ── 🦭 눈 위의 감성 물범 ───────────────────────────── */
+  { type:'seal', tier:'small',  name:'헤트라스 퍼퓸 핸드크림 선물세트', band:'1만 원대 미만', price:'9,800원', url:'https://link.coupang.com/a/i7AQ8gI7pI',
+    why:'예쁜 패키지와 좋은 향을 오래 곁에 두는 감성 물범에게 딱.' },
+  { type:'seal', tier:'main',   name:'무드등 겸 블루투스 스피커', band:'3~5만 원대', price:'3만 5천~4만 9천원', url:'',
+    why:'조용한 방에 빛과 음악을 같이 들여놓는 선물.' },
+  { type:'seal', tier:'special', name:'전시·미술관 연간 이용권', band:'5~10만 원대', price:'5만 5천~8만원', url:'',
+    why:'혼자 오래 머무는 시간을 선물하는 티켓이에요.' },
+
+  /* ── 🦦 눈밭 스노보드 수달 ──────────────────────────── */
+  { type:'otter', tier:'small',  name:'손난로 보조배터리 10,000mAh 2in1', band:'1~2만 원대', price:'1만 9천원', url:'https://link.coupang.com/a/i7AYmAw76y',
+    why:'밖에서 오래 노는 수달에게는 필수템이에요.' },
+  { type:'otter', tier:'main',   name:'방한 장갑 + 넥워머 세트', band:'3~5만 원대', price:'3만~4만 5천원', url:'',
+    why:'추운 건 안 무서워하는데 손은 시린 사람에게.' },
+  { type:'otter', tier:'special', name:'스키·보드 리프트 이용권', band:'5~10만 원대', price:'6만~9만원', url:'',
+    why:'주말마다 눈밭으로 나가는 사람에게 딱이에요.' },
+
+  /* ── 🐶 무대 찾는 반짝이 강아지 ─────────────────────── */
+  { type:'dog', tier:'small',  name:'셀카봉 + 미니 조명 세트', band:'1~2만 원대', price:'1만 2천~1만 8천원', url:'',
+    why:'사진 찍히는 게 제일 신나는 강아지에게.' },
+  { type:'dog', tier:'main',   name:'제노브 1.55m 블루투스 셀카 삼각대', band:'3~5만 원대', price:'3만 4,700원', url:'https://link.coupang.com/a/i7CvBVDuGi',
+    why:'파티에서 단체 사진·릴스까지 한 번에 찍어 남기는 반짝이 강아지의 필수템.' },
+  { type:'dog', tier:'special', name:'홈파티 케이터링 4인 세트', band:'5~10만 원대', price:'5만 5천~9만원', url:'',
+    why:'내가 연 파티에 초대할 사람들을 위한 선물이에요.' }
+];
+
+
+/* ============================================================================
+   ★★★ 제휴 링크 설정 ★★★
+   1) 쿠팡파트너스 링크: PRODUCTS 배열의 해당 상품 url 자리에 단축주소를 붙여넣기
+   2) url 을 비워 두면 '상품명'으로 네이버 쇼핑 검색이 열립니다(수수료 없음·테스트용)
+   ========================================================================== */
+const AFFILIATE = {
+  fallbackSearch: 'https://search.shopping.naver.com/search/all?query='
+};
+
+/* 실제 참여자 수를 알게 되면 숫자만 넣으세요. null 이면 화면에 표시되지 않습니다.
+   (지어낸 숫자는 표시광고법상 문제가 될 수 있어 기본값은 비워 두었습니다) */
+const SOCIAL_PROOF = { participants: null };
+
+/* ============================================================================
+   ★★★ ⑥ 도감 카드용 캐릭터 데이터 (특징·레벨·LIKE·HATE) ★★★
+   - 기존 TYPES 의 스토리(story)·팩폭(check)·주의보(warning)는 TMI 탭에 그대로 사용합니다.
+   - levels: [이름, Lv] — 레퍼런스처럼 Lv.6~9 사이로 가볍게
+   ========================================================================== */
+const DEX = {
+  cat: {
+    features:['좋다고 말하기 전에 이미 동선 다 짜 둠','안 나간다 하면서 나가면 제일 잘 놈'],
+    levels:[['계획력',9],['인내력',8],['표정관리',7]],
+    likes:['말 안 해도 눈치채 주는 사람','시간 딱 맞춰 오는 사람','집에서 조용히 같이 있어 주는 사람'],
+    hates:['당일에 “아무 데나 가자” 하는 사람','답 안 해 놓고 나중에 우는 사람','내 계획 묻지도 않고 바꾸는 사람']
+  },
+  owl: {
+    features:['파티 도착 10초 만에 구석 자리 찾음','머릿속으로 12월을 세 번 살아 봄'],
+    levels:[['관찰력',9],['상상력',8],['실행력',6]],
+    likes:['“왜 그럴까”를 같이 고민해 주는 사람','혼자 생각할 시간을 주는 사람','조용한 카페 자리를 아는 사람'],
+    hates:['말 끊고 결론부터 내리는 사람','당일에 계획 세우자고 하는 사람','생각하는 동안 재촉하는 사람']
+  },
+  eagle: {
+    features:['“몇 명? 예산?” 3분이면 정리 끝','다 해 놓고 “괜찮아”부터 말함'],
+    levels:[['추진력',9],['정리력',8],['눈물참기',7]],
+    likes:['“네가 정한 대로 하자” 해 주는 사람','일 벌이면 같이 끝까지 가는 사람','고맙다고 말해 주는 사람'],
+    hates:['“알아서 해 줘”만 하고 손 떼는 사람','결정 미루고 눈치만 보는 사람','끝나고 “원래 이래야지” 하는 사람']
+  },
+  fox: {
+    features:['아이디어는 열 개, 끝난 건 두 개','재밌으면 일단 지르고 봄'],
+    levels:[['아이디어력',9],['추진력',8],['마무리력',6]],
+    likes:['내 농담에 제일 먼저 웃는 사람','“가자”에 같이 뛰어나오는 사람','내 아이디어에 살 붙여 주는 사람'],
+    hates:['재밌는 얘기에 “그래서 결론?” 하는 사람','새로운 거에 “안 될걸” 하는 사람','해 보지도 않고 접는 사람']
+  },
+  swan: {
+    features:['말투만 바뀌어도 제일 먼저 알아챔','내 마음은 맨 마지막에 챙김'],
+    levels:[['공감력',9],['눈총력',9],['자기챙김',6]],
+    likes:['“너는 어때?” 먼저 물어봐 주는 사람','조용한 다정함을 알아봐 주는 사람','웃는 얼굴로 끝까지 들어 주는 사람'],
+    hates:['말 많고 시끄러운 자리','내 마음을 함부로 단정하는 사람','“왜 말 안 했어”라고 나중에 묻는 사람']
+  },
+  rabbit: {
+    features:['받은 선물보다 그날 대화를 기억함','편지 쓰다 찢고 다시 씀'],
+    levels:[['감수성',9],['상상력',8],['눈물참기',7]],
+    likes:['내 편지에 답장해 주는 사람','오래된 사진 같이 봐 주는 사람','말없이 옆에 있어 주는 사람'],
+    hates:['“그런 걸 왜 기억해?” 하는 사람','감정을 웃음으로 넘기는 사람','“바빠”로 대화 끝내는 사람']
+  },
+  bear: {
+    features:['누가 어디서 누구랑 만나는지 다 앎','내 선물은 늘 “아무거나”로 끝남'],
+    levels:[['포용력',9],['챙김력',9],['자기표현',6]],
+    likes:['“너는 뭐 먹고 싶어?” 물어봐 주는 사람','내가 챙긴 걸 알아봐 주는 사람','먼저 안아 주는 사람'],
+    hates:['아무도 안 챙기는 모임 분위기','“난 상관없어”만 반복하는 사람','끝나고 조용히 사라지는 사람']
+  },
+  deer: {
+    features:['눈만 오면 사진부터 찍으러 나감','약속 열두 개 잡고 26일에 눕'],
+    levels:[['텐션',9],['친화력',9],['체력',6]],
+    likes:['“가자”에 3초 만에 답장하는 사람','내 플레이리스트에 같이 춤추는 사람','사진 같이 찍어 주는 사람'],
+    hates:['“집에서 보자”만 하는 사람','텐션에 물 끼얹는 사람','사진 안 찍고 가는 사람']
+  },
+  beaver: {
+    features:['트리 세우기 전에 설명서부터 펼침','계획 어긋나면 속으로 1부터 셈'],
+    levels:[['준비력',9],['정리력',8],['순발력',6]],
+    likes:['정해진 시간에 딱 오는 사람','내 리스트를 믿어 주는 사람','늦을 땐 미리 알려 주는 사람'],
+    hates:['30분 늦고 연락도 없는 사람','“그때그때 하면 되지” 하는 사람','내 준비를 “너무해”로 넘기는 사람']
+  },
+  penguin: {
+    features:['말없이 핫팩 두 개 챙겨 옴','못 먹는 메뉴는 다 기억함'],
+    levels:[['배려력',9],['기억력',9],['표현력',6]],
+    likes:['챙긴 걸 알아봐 주는 사람','말없이 손 잡아 주는 사람','조용한 다정함을 아는 사람'],
+    hates:['티 내는 사람만 챙기는 분위기','“말을 해야 알지” 하는 사람','챙긴 걸 당연하게 여기는 사람']
+  },
+  raccoon: {
+    features:['약속 30분 전에 이미 출발함','계산서 앞에서 카드부터 꺼냄'],
+    levels:[['일정관리',9],['책임감',9],['손해보기',6]],
+    likes:['시간 잘 지키는 사람','“이번엔 내가 할게” 하는 사람','공지 읽고 답장하는 사람'],
+    hates:['읽씹하고 당일에 나타나는 사람','“적당히 하자”만 말하는 사람','계산할 때 화장실 가는 사람']
+  },
+  squirrel: {
+    features:['손에 뭐라도 들고 만나러 감','내 몫은 늘 맨 마지막'],
+    levels:[['손솜씨',9],['나눔력',9],['자기주장',6]],
+    likes:['내 쿠키 두 개 먹어 주는 사람','“이거 너 주려고” 해 주는 사람','포장 예쁘게 뜯어 주는 사람'],
+    hates:['준 것만 세는 사람','“그런 건 사 먹지” 하는 사람','먹을 때 사진도 안 찍는 사람']
+  },
+  hedgehog: {
+    features:['설명서 안 읽고 일단 만져 봄','고쳐 놓고 “방금”이라고만 함'],
+    levels:[['손재주',9],['해결력',8],['수다력',6]],
+    likes:['“이거 언제 고쳤어?” 놀라 주는 사람','말없이 옆에서 거들어 주는 사람','뭐든 직접 해 보는 사람'],
+    hates:['말로만 아는 척하는 사람','고쳐 준 걸 못 본 척하는 사람','“그냥 새로 사” 하는 사람']
+  },
+  seal: {
+    features:['계획 세우다 지쳐서 눈 보러 나감','제일 예쁜 사진은 혼자 보관함'],
+    levels:[['감성',9],['여유',8],['결단력',6]],
+    likes:['같이 오래 서 있어 주는 사람','“예쁘다” 한마디 해 주는 사람','빨리 가자고 안 재촉하는 사람'],
+    hates:['“빨리빨리” 재촉하는 사람','사진 찍는다고 뭐라 하는 사람','일정 꽉 채우는 사람']
+  },
+  otter: {
+    features:['눈만 오면 장갑보다 몸이 먼저 나감','“2차 가자”를 제일 먼저 말함'],
+    levels:[['순발력',9],['친화력',9],['챙김력',6]],
+    likes:['“나갈까?”에 바로 “콜” 하는 사람','빌려주고 웃어 주는 사람','끝까지 같이 남아 주는 사람'],
+    hates:['“내일 일 있어”로 끝내는 사람','노는 데 계산적인 사람','“그만 가자”만 하는 사람']
+  },
+  dog: {
+    features:['“여기 봐!”를 하루에 열 번 외침','집에 오면 갑자기 조용해짐'],
+    levels:[['텐션',9],['리액션',9],['차분함',6]],
+    likes:['내 사진 예쁘게 찍어 주는 사람','내 얘기에 크게 웃어 주는 사람','같이 사진 찍자고 하는 사람'],
+    hates:['사진 찍을 때 뒤돌아서는 사람','분위기 확 식히는 사람','“조용히 좀” 하는 사람']
+  }
+};
+
+/* ============================================================================
+   ★★★ ⑦ 캐릭터별 컬러 팔레트 (a=포인트, t=배경 틴트, d=진한 글자, fur=몸색) ★★★
+   ========================================================================== */
+const PAL = {
+  cat:      { a:'#F7872D', t:'#FFF1E3', d:'#B4570D', h:'#DE6817', fur:'#FFF6EC' },
+  owl:      { a:'#8663DC', t:'#F2ECFF', d:'#5F45A8', h:'#6B49C4', fur:'#EDE3FF' },
+  eagle:    { a:'#3B6FD4', t:'#EAF1FC', d:'#24509F', h:'#2A5CBE', fur:'#FFF7E9' },
+  fox:      { a:'#D6462C', t:'#FFEAE4', d:'#9B2C17', h:'#C13A22', fur:'#D6462C' },
+  swan:     { a:'#5BAFD6', t:'#EDF8FD', d:'#2F7593', h:'#3D8FB4', fur:'#FFFDF8' },
+  rabbit:   { a:'#D96EA3', t:'#FDEDF4', d:'#A94D7C', h:'#C4638F', fur:'#FFF5F9' },
+  bear:     { a:'#C08A46', t:'#FBF1DF', d:'#8A5C21', h:'#A06F2A', fur:'#DCAD70' },
+  deer:     { a:'#2FA57F', t:'#E8F7F0', d:'#1B7157', h:'#1C8062', fur:'#EBCBA3' },
+  beaver:   { a:'#7E9B57', t:'#F2F6E7', d:'#54692F', h:'#5E7A38', fur:'#DCBD90' },
+  penguin:  { a:'#3D8DC0', t:'#E5F3FB', d:'#23638E', h:'#2A78A8', fur:'#39434F' },
+  raccoon:  { a:'#6E7A8F', t:'#EEF0F5', d:'#48536B', h:'#56617A', fur:'#CDD1DA' },
+  squirrel: { a:'#D99732', t:'#FFF7E4', d:'#A26E13', h:'#BE7C1E', fur:'#D08B53' },
+  hedgehog: { a:'#5E8F6F', t:'#EBF4EE', d:'#3A6349', h:'#47795A', fur:'#F6E7D1' },
+  seal:     { a:'#7E99B8', t:'#F0F4FA', d:'#5A738F', h:'#6A819C', fur:'#DEE8F3' },
+  otter:    { a:'#45B3A2', t:'#E5F8F4', d:'#22796C', h:'#2C9184', fur:'#CD9463' },
+  dog:      { a:'#F2695F', t:'#FFEEEB', d:'#B8352B', h:'#DE4E43', fur:'#FFEBD9' }
+};
+
+/* ============================================================================
+   ★★★ ⑧ 캐릭터 인라인 SVG 일러스트 (굵은 외곽선 + 볼터치) ★★★
+   ========================================================================== */
+const INK = '#2E2723';
+const eyeDot = (x, y, r) => `<ellipse cx="${x}" cy="${y}" rx="${r}" ry="${r*1.12}" fill="${INK}"/><circle cx="${x-r*0.32}" cy="${y-r*0.38}" r="${Math.max(2, r*0.32)}" fill="#FFFFFF"/>`;
+const cheeks = (x1, x2, y) => `<ellipse cx="${x1}" cy="${y}" rx="12" ry="7" fill="#FF9CAF" opacity=".5"/><ellipse cx="${x2}" cy="${y}" rx="12" ry="7" fill="#FF9CAF" opacity=".5"/>`;
+const mouth = (x, y, w) => `<path d="M${x-w/2} ${y} q${w/2} ${w*0.6} ${w} 0" fill="none" stroke="${INK}" stroke-width="3.6" stroke-linecap="round"/>`;
+const spark = (x, y, s, c) => `<path d="M${x} ${y-s} L${x+s*0.3} ${y-s*0.3} L${x+s} ${y} L${x+s*0.3} ${y+s*0.3} L${x} ${y+s} L${x-s*0.3} ${y+s*0.3} L${x-s} ${y} L${x-s*0.3} ${y-s*0.3} Z" fill="${c}"/>`;
+
+const ART = {
+  /* 🐈 고양이 — 계획표 + 목도리 */
+  cat(p){
+    return `
+    <ellipse cx="100" cy="182" rx="52" ry="32" fill="${p.fur}" stroke="${INK}" stroke-width="5"/>
+    <path d="M62 58 L52 16 L96 40" fill="${p.fur}" stroke="${INK}" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M138 58 L148 16 L104 40" fill="${p.fur}" stroke="${INK}" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M65 50 L60 28 L84 42 Z" fill="#FFC7AC"/>
+    <path d="M135 50 L140 28 L116 42 Z" fill="#FFC7AC"/>
+    <ellipse cx="100" cy="96" rx="60" ry="54" fill="${p.fur}" stroke="${INK}" stroke-width="5"/>
+    <path d="M54 138 Q100 162 146 138 L146 156 Q100 180 54 156 Z" fill="${p.a}" stroke="${INK}" stroke-width="4.5" stroke-linejoin="round"/>
+    <path d="M108 162 l0 24" stroke="${p.d}" stroke-width="8" stroke-linecap="round"/>
+    ${eyeDot(76, 94, 7.5)}${eyeDot(124, 94, 7.5)}
+    <path d="M100 106 l-6 -5 h12 z" fill="#F1728A"/>
+    ${mouth(100, 114, 15)}
+    <path d="M44 98 h-14 M44 110 l-13 5 M156 98 h14 M156 110 l13 5" stroke="${INK}" stroke-width="3" stroke-linecap="round" opacity=".55"/>
+    ${cheeks(58, 142, 108)}`;
+  },
+  /* 🦉 부엉이 — 관찰자 */
+  owl(p){
+    return `
+    <path d="M64 46 L54 16 L86 32" fill="${p.a}" stroke="${INK}" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M136 46 L146 16 L114 32" fill="${p.a}" stroke="${INK}" stroke-width="5" stroke-linejoin="round"/>
+    <ellipse cx="100" cy="112" rx="64" ry="70" fill="${p.a}" stroke="${INK}" stroke-width="5"/>
+    <ellipse cx="100" cy="148" rx="34" ry="27" fill="#FFF7EC" opacity=".92"/>
+    <circle cx="72" cy="98" r="25" fill="#FFFDF8" stroke="${INK}" stroke-width="4"/>
+    <circle cx="128" cy="98" r="25" fill="#FFFDF8" stroke="${INK}" stroke-width="4"/>
+    <ellipse cx="74" cy="100" rx="10" ry="11" fill="${INK}"/><circle cx="70" cy="96" r="3.4" fill="#fff"/>
+    <ellipse cx="126" cy="100" rx="10" ry="11" fill="${INK}"/><circle cx="122" cy="96" r="3.4" fill="#fff"/>
+    <path d="M100 112 l-9 8 9 13 9 -13 z" fill="#F5A93C" stroke="${INK}" stroke-width="3.4" stroke-linejoin="round"/>
+    <path d="M82 182 v10 M118 182 v10" stroke="${INK}" stroke-width="5" stroke-linecap="round"/>
+    ${cheeks(56, 144, 116)}`;
+  },
+  /* 🦅 독수리 — 지휘관 */
+  eagle(p){
+    return `
+    <ellipse cx="100" cy="184" rx="48" ry="28" fill="${p.a}" stroke="${INK}" stroke-width="5"/>
+    <path d="M76 44 L66 14 L92 34 Z" fill="${p.fur}" stroke="${INK}" stroke-width="4.5" stroke-linejoin="round"/>
+    <path d="M100 38 L100 6 L112 32 Z" fill="${p.fur}" stroke="${INK}" stroke-width="4.5" stroke-linejoin="round"/>
+    <path d="M124 44 L134 14 L108 34 Z" fill="${p.fur}" stroke="${INK}" stroke-width="4.5" stroke-linejoin="round"/>
+    <ellipse cx="100" cy="100" rx="57" ry="53" fill="${p.fur}" stroke="${INK}" stroke-width="5"/>
+    <path d="M100 108 l15 7 -15 14 -15 -14 z" fill="#F2B23C" stroke="${INK}" stroke-width="3.6" stroke-linejoin="round"/>
+    ${eyeDot(78, 88, 7)}${eyeDot(122, 88, 7)}
+    <path d="M66 74 l16 3 M134 74 l-16 3" stroke="${INK}" stroke-width="4" stroke-linecap="round"/>
+    <path d="M56 146 q44 20 88 0" fill="none" stroke="${p.a}" stroke-width="9" stroke-linecap="round"/>
+    ${cheeks(58, 142, 108)}`;
+  },
+  /* 🦊 여우 — 아이디어 */
+  fox(p){
+    return `
+    <ellipse cx="100" cy="184" rx="46" ry="28" fill="${p.a}" stroke="${INK}" stroke-width="5"/>
+    <path d="M64 62 L50 12 L98 40" fill="${p.a}" stroke="${INK}" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M136 62 L150 12 L102 40" fill="${p.a}" stroke="${INK}" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M68 50 L63 32 L83 43 Z" fill="#FFC7B0"/>
+    <path d="M132 50 L137 32 L117 43 Z" fill="#FFC7B0"/>
+    <ellipse cx="100" cy="98" rx="59" ry="52" fill="${p.a}" stroke="${INK}" stroke-width="5"/>
+    <ellipse cx="100" cy="132" rx="33" ry="23" fill="#FFF7ED" stroke="${INK}" stroke-width="4"/>
+    ${eyeDot(76, 92, 7)}${eyeDot(124, 92, 7)}
+    <ellipse cx="100" cy="120" rx="7.5" ry="5.5" fill="${INK}"/>
+    ${mouth(100, 130, 16)}
+    ${cheeks(60, 140, 110)}`;
+  },
+  /* 🦢 백조 — 조용한 등불 */
+  swan(p){
+    return `
+    <ellipse cx="96" cy="174" rx="54" ry="26" fill="${p.fur}" stroke="${INK}" stroke-width="5"/>
+    <path d="M46 170 C36 164 30 172 34 180 C40 186 50 182 54 176" fill="${p.fur}" stroke="${INK}" stroke-width="4.6" stroke-linejoin="round"/>
+    <path d="M74 166 q26 -12 50 -2" fill="none" stroke="${INK}" stroke-width="3" stroke-linecap="round" opacity=".22"/>
+    <path d="M108 166 C102 138 110 110 126 96" fill="none" stroke="${INK}" stroke-width="19" stroke-linecap="round"/>
+    <path d="M108 166 C102 138 110 110 126 96" fill="none" stroke="${p.fur}" stroke-width="12" stroke-linecap="round"/>
+    <circle cx="134" cy="84" r="24" fill="${p.fur}" stroke="${INK}" stroke-width="5"/>
+    <path d="M156 78 l16 8 -16 10 -5 -9 z" fill="#F5A93C" stroke="${INK}" stroke-width="3.2" stroke-linejoin="round"/>
+    <circle cx="140" cy="77" r="3.8" fill="${INK}"/>
+    <ellipse cx="131" cy="99" rx="9.5" ry="3.8" fill="#FF9CAF" opacity=".45"/>
+    ${spark(40, 58, 11, p.a)}${spark(172, 126, 8, p.a)}`;
+  },
+  /* 🐇 토끼 — 달빛 편지 */
+  rabbit(p){
+    return `
+    <ellipse cx="100" cy="184" rx="46" ry="27" fill="${p.fur}" stroke="${INK}" stroke-width="5"/>
+    <ellipse cx="78" cy="44" rx="16" ry="40" fill="${p.fur}" stroke="${INK}" stroke-width="5" transform="rotate(-9 78 44)"/>
+    <ellipse cx="122" cy="44" rx="16" ry="40" fill="${p.fur}" stroke="${INK}" stroke-width="5" transform="rotate(9 122 44)"/>
+    <ellipse cx="78" cy="46" rx="7" ry="28" fill="#FFC9DC" transform="rotate(-9 78 46)"/>
+    <ellipse cx="122" cy="46" rx="7" ry="28" fill="#FFC9DC" transform="rotate(9 122 46)"/>
+    <ellipse cx="100" cy="114" rx="57" ry="51" fill="${p.fur}" stroke="${INK}" stroke-width="5"/>
+    <ellipse cx="100" cy="136" rx="26" ry="17" fill="#FFFCF8" stroke="${INK}" stroke-width="3.6"/>
+    ${eyeDot(78, 108, 7)}${eyeDot(122, 108, 7)}
+    <ellipse cx="100" cy="128" rx="6.5" ry="5" fill="#EF7A94"/>
+    <rect x="94" y="138" width="12" height="12" rx="2.5" fill="#fff" stroke="${INK}" stroke-width="3"/>
+    <path d="M100 138 v12" stroke="${INK}" stroke-width="2.4"/>
+    ${cheeks(60, 140, 124)}
+    ${spark(160, 60, 10, p.a)}`;
+  },
+  /* 🐻 곰 — 모두를 안는 */
+  bear(p){
+    return `
+    <ellipse cx="100" cy="184" rx="54" ry="30" fill="${p.fur}" stroke="${INK}" stroke-width="5"/>
+    <circle cx="56" cy="62" r="23" fill="${p.fur}" stroke="${INK}" stroke-width="5"/>
+    <circle cx="144" cy="62" r="23" fill="${p.fur}" stroke="${INK}" stroke-width="5"/>
+    <circle cx="56" cy="62" r="11" fill="#F0C793" opacity=".8"/>
+    <circle cx="144" cy="62" r="11" fill="#F0C793" opacity=".8"/>
+    <ellipse cx="100" cy="106" rx="61" ry="55" fill="${p.fur}" stroke="${INK}" stroke-width="5"/>
+    <ellipse cx="100" cy="128" rx="33" ry="24" fill="#FFF6E7" stroke="${INK}" stroke-width="3.6"/>
+    ${eyeDot(76, 96, 7)}${eyeDot(124, 96, 7)}
+    <ellipse cx="100" cy="118" rx="9" ry="6.5" fill="${INK}"/>
+    <path d="M100 125 v8 M100 133 q-8 8 -15 1 M100 133 q8 8 15 1" fill="none" stroke="${INK}" stroke-width="3.2" stroke-linecap="round"/>
+    ${cheeks(58, 142, 110)}`;
+  },
+  /* 🦌 사슴 — 파티 */
+  deer(p){
+    return `
+    <ellipse cx="100" cy="184" rx="48" ry="28" fill="${p.fur}" stroke="${INK}" stroke-width="5"/>
+    <path d="M76 54 C68 38 62 28 60 14 M64 30 l-14 -6 M70 42 l-15 3" fill="none" stroke="${INK}" stroke-width="5" stroke-linecap="round"/>
+    <path d="M124 54 C132 38 138 28 140 14 M136 30 l14 -6 M130 42 l15 3" fill="none" stroke="${INK}" stroke-width="5" stroke-linecap="round"/>
+    <ellipse cx="52" cy="82" rx="19" ry="12" fill="${p.fur}" stroke="${INK}" stroke-width="4.5" transform="rotate(-22 52 82)"/>
+    <ellipse cx="148" cy="82" rx="19" ry="12" fill="${p.fur}" stroke="${INK}" stroke-width="4.5" transform="rotate(22 148 82)"/>
+    <ellipse cx="100" cy="106" rx="56" ry="54" fill="${p.fur}" stroke="${INK}" stroke-width="5"/>
+    <ellipse cx="100" cy="130" rx="30" ry="22" fill="#FFF8EC" stroke="${INK}" stroke-width="3.6"/>
+    ${eyeDot(78, 98, 7)}${eyeDot(122, 98, 7)}
+    <ellipse cx="100" cy="122" rx="8" ry="6" fill="${INK}"/>
+    ${mouth(100, 132, 15)}
+    <ellipse cx="66" cy="112" rx="6" ry="4.5" fill="#FFF3DE" opacity=".9"/>
+    <ellipse cx="134" cy="112" rx="6" ry="4.5" fill="#FFF3DE" opacity=".9"/>
+    ${spark(172, 36, 10, p.a)}${spark(30, 150, 8, p.a)}`;
+  },
+  /* 🦫 비버 — 체크리스트 */
+  beaver(p){
+    return `
+    <ellipse cx="146" cy="178" rx="23" ry="14" fill="${p.d}" stroke="${INK}" stroke-width="4.5" transform="rotate(-14 146 178)"/>
+    <path d="M134 181 l10 -8 M140 185 l10 -8" stroke="#FFF3E2" stroke-width="2.6" opacity=".45"/>
+    <ellipse cx="100" cy="188" rx="45" ry="24" fill="${p.fur}" stroke="${INK}" stroke-width="5"/>
+    <circle cx="58" cy="64" r="16" fill="${p.fur}" stroke="${INK}" stroke-width="4.5"/>
+    <circle cx="142" cy="64" r="16" fill="${p.fur}" stroke="${INK}" stroke-width="4.5"/>
+    <ellipse cx="100" cy="106" rx="58" ry="55" fill="${p.fur}" stroke="${INK}" stroke-width="5"/>
+    <ellipse cx="100" cy="132" rx="30" ry="23" fill="#FFF6E8" stroke="${INK}" stroke-width="3.6"/>
+    ${eyeDot(78, 96, 7)}${eyeDot(122, 96, 7)}
+    <ellipse cx="100" cy="122" rx="8" ry="5.5" fill="#8A5A3B" stroke="${INK}" stroke-width="2"/>
+    <rect x="89" y="132" width="22" height="17" rx="3" fill="#fff" stroke="${INK}" stroke-width="3"/>
+    <path d="M100 132 v17" stroke="${INK}" stroke-width="2.6"/>
+    ${cheeks(60, 140, 112)}`;
+  },
+  /* 🐧 펭귄 — 목도리 */
+  penguin(p){
+    return `
+    <ellipse cx="100" cy="122" rx="61" ry="66" fill="${p.fur}" stroke="${INK}" stroke-width="5"/>
+    <ellipse cx="100" cy="138" rx="39" ry="48" fill="#FFFCF6"/>
+    <ellipse cx="100" cy="104" rx="41" ry="33" fill="#FFFCF6"/>
+    <path d="M58 64 Q100 26 142 64 Z" fill="${p.a}" stroke="${INK}" stroke-width="4.5" stroke-linejoin="round"/>
+    <rect x="52" y="58" width="96" height="15" rx="7.5" fill="${p.a}" stroke="${INK}" stroke-width="4.5"/>
+    <circle cx="100" cy="26" r="10" fill="#fff" stroke="${INK}" stroke-width="4"/>
+    ${eyeDot(80, 100, 6.5)}${eyeDot(120, 100, 6.5)}
+    <path d="M100 108 l11 7 -11 10 -11 -10 z" fill="#F5A93C" stroke="${INK}" stroke-width="3.2" stroke-linejoin="round"/>
+    <path d="M58 148 q42 18 84 0 l0 15 q-42 18 -84 0 z" fill="${p.a}" stroke="${INK}" stroke-width="4.4" stroke-linejoin="round"/>
+    <path d="M120 156 l0 22" stroke="${p.a}" stroke-width="9" stroke-linecap="round"/>
+    ${cheeks(64, 136, 106)}`;
+  },
+  /* 🦝 너구리 — 반장 */
+  raccoon(p){
+    return `
+    <ellipse cx="100" cy="188" rx="44" ry="23" fill="${p.fur}" stroke="${INK}" stroke-width="5"/>
+    <path d="M62 56 L50 24 L88 38" fill="${p.fur}" stroke="${INK}" stroke-width="4.8" stroke-linejoin="round"/>
+    <path d="M138 56 L150 24 L112 38" fill="${p.fur}" stroke="${INK}" stroke-width="4.8" stroke-linejoin="round"/>
+    <path d="M66 50 L60 34 L80 42 Z" fill="#4A4A55"/>
+    <path d="M134 50 L140 34 L120 42 Z" fill="#4A4A55"/>
+    <ellipse cx="100" cy="104" rx="59" ry="54" fill="${p.fur}" stroke="${INK}" stroke-width="5"/>
+    <path d="M44 92 q56 -30 112 0 q-16 26 -56 20 q-40 6 -56 -20 z" fill="#3E3E48" stroke="${INK}" stroke-width="2.6"/>
+    <circle cx="76" cy="92" r="10" fill="#FFFDF8"/><circle cx="76" cy="93" r="5.4" fill="${INK}"/>
+    <circle cx="124" cy="92" r="10" fill="#FFFDF8"/><circle cx="124" cy="93" r="5.4" fill="${INK}"/>
+    <ellipse cx="100" cy="134" rx="28" ry="19" fill="#FFF8F0" stroke="${INK}" stroke-width="3.4"/>
+    <ellipse cx="100" cy="128" rx="7.5" ry="5.5" fill="${INK}"/>
+    ${mouth(100, 138, 15)}
+    ${cheeks(54, 146, 108)}`;
+  },
+  /* 🐿️ 다람쥐 — 쿠키 */
+  squirrel(p){
+    return `
+    <path d="M134 190 C170 184 186 154 174 118 C168 100 154 88 140 90 C154 108 156 130 144 148 C138 158 134 174 134 190 Z" fill="${p.d}" stroke="${INK}" stroke-width="4.6" stroke-linejoin="round"/>
+    <path d="M146 176 C158 158 160 130 150 108" fill="none" stroke="${p.fur}" stroke-width="7" stroke-linecap="round" opacity=".55"/>
+    <ellipse cx="100" cy="188" rx="43" ry="23" fill="${p.fur}" stroke="${INK}" stroke-width="5"/>
+    <path d="M74 54 L64 22 L94 38" fill="${p.fur}" stroke="${INK}" stroke-width="4.8" stroke-linejoin="round"/>
+    <path d="M126 54 L136 22 L106 38" fill="${p.fur}" stroke="${INK}" stroke-width="4.8" stroke-linejoin="round"/>
+    <path d="M76 48 L71 31 L88 40 Z" fill="#E9BE92"/>
+    <path d="M124 48 L129 31 L112 40 Z" fill="#E9BE92"/>
+    <ellipse cx="100" cy="106" rx="56" ry="52" fill="${p.fur}" stroke="${INK}" stroke-width="5"/>
+    <ellipse cx="100" cy="132" rx="27" ry="19" fill="#FFF8EE" stroke="${INK}" stroke-width="3.4"/>
+    ${eyeDot(78, 98, 7)}${eyeDot(122, 98, 7)}
+    <ellipse cx="100" cy="124" rx="7" ry="5.5" fill="${INK}"/>
+    <rect x="95" y="136" width="10" height="11" rx="2" fill="#fff" stroke="${INK}" stroke-width="2.8"/>
+    ${cheeks(58, 142, 116)}`;
+  },
+  /* 🦔 고슴도치 — 전구 */
+  hedgehog(p){
+    let sp = '';
+    const n = 8, cx = 100, cy = 126;
+    for (let i = 0; i <= n * 2; i++) {
+      const deg = 190 - (i * (190 + 10) / (n * 2));
+      const rad = (deg * Math.PI) / 180;
+      const r = i % 2 ? 56 : 78;
+      sp += `${i ? 'L' : 'M'}${(cx + Math.cos(rad) * r).toFixed(1)} ${(cy - Math.sin(rad) * r).toFixed(1)} `;
+    }
+    return `
+    <path d="${sp}Z" fill="${p.d}" stroke="${INK}" stroke-width="5" stroke-linejoin="round"/>
+    <ellipse cx="100" cy="130" rx="50" ry="45" fill="${p.fur}" stroke="${INK}" stroke-width="5"/>
+    ${eyeDot(80, 120, 7)}${eyeDot(120, 120, 7)}
+    <ellipse cx="100" cy="142" rx="8" ry="6" fill="${INK}"/>
+    ${mouth(100, 150, 13)}
+    ${cheeks(64, 136, 136)}
+    <circle cx="160" cy="58" r="11" fill="#FFE79B" stroke="${INK}" stroke-width="3.4"/>
+    <path d="M160 42 v-6 M173 48 l5 -4 M147 48 l-5 -4 M174 68 l6 1 M146 68 l-6 1" stroke="${p.d}" stroke-width="3.2" stroke-linecap="round"/>`;
+  },
+  /* 🦭 물범 — 눈 위 감성 */
+  seal(p){
+    return `
+    <ellipse cx="100" cy="118" rx="63" ry="60" fill="${p.fur}" stroke="${INK}" stroke-width="5"/>
+    <ellipse cx="100" cy="136" rx="31" ry="23" fill="#FFFBF5" stroke="${INK}" stroke-width="3.4"/>
+    <path d="M100 128 l-8 5 8 6 8 -6 z" fill="${INK}"/>
+    <path d="M100 139 v6 M100 145 q-8 6 -14 0 M100 145 q8 6 14 0" fill="none" stroke="${INK}" stroke-width="3" stroke-linecap="round"/>
+    <path d="M62 104 q9 -9 18 0 M120 104 q9 -9 18 0" fill="none" stroke="${INK}" stroke-width="4" stroke-linecap="round"/>
+    <path d="M46 128 h-14 M46 138 l-13 4 M154 128 h14 M154 138 l13 4" stroke="${INK}" stroke-width="3" stroke-linecap="round" opacity=".5"/>
+    ${cheeks(58, 142, 122)}
+    <circle cx="46" cy="52" r="4" fill="${p.a}" opacity=".55"/><circle cx="164" cy="72" r="4" fill="${p.a}" opacity=".6"/><circle cx="34" cy="84" r="3" fill="${p.a}" opacity=".5"/>`;
+  },
+  /* 🦦 수달 — 스노보드 */
+  otter(p){
+    return `
+    <ellipse cx="100" cy="188" rx="42" ry="22" fill="${p.fur}" stroke="${INK}" stroke-width="5"/>
+    <circle cx="56" cy="68" r="14" fill="${p.fur}" stroke="${INK}" stroke-width="4.5"/>
+    <circle cx="144" cy="68" r="14" fill="${p.fur}" stroke="${INK}" stroke-width="4.5"/>
+    <ellipse cx="100" cy="108" rx="57" ry="53" fill="${p.fur}" stroke="${INK}" stroke-width="5"/>
+    <path d="M52 56 q48 -26 96 0" fill="none" stroke="${p.d}" stroke-width="7" stroke-linecap="round"/>
+    <circle cx="76" cy="52" r="16" fill="${p.t}" stroke="${p.d}" stroke-width="6"/>
+    <circle cx="124" cy="52" r="16" fill="${p.t}" stroke="${p.d}" stroke-width="6"/>
+    <ellipse cx="100" cy="132" rx="29" ry="20" fill="#FFF8EC" stroke="${INK}" stroke-width="3.4"/>
+    ${eyeDot(78, 100, 7)}${eyeDot(122, 100, 7)}
+    <ellipse cx="100" cy="126" rx="8" ry="6" fill="${INK}"/>
+    ${mouth(100, 136, 15)}
+    <path d="M46 128 l-12 3 M46 138 l-12 6 M154 128 l12 3 M154 138 l12 6" stroke="${INK}" stroke-width="3" stroke-linecap="round" opacity=".5"/>
+    ${cheeks(60, 140, 114)}`;
+  },
+  /* 🐶 강아지 — 반짝이 */
+  dog(p){
+    return `
+    <ellipse cx="100" cy="188" rx="43" ry="23" fill="${p.fur}" stroke="${INK}" stroke-width="5"/>
+    <ellipse cx="52" cy="122" rx="19" ry="35" fill="${p.d}" stroke="${INK}" stroke-width="4.8" transform="rotate(12 52 122)"/>
+    <ellipse cx="148" cy="122" rx="19" ry="35" fill="${p.d}" stroke="${INK}" stroke-width="4.8" transform="rotate(-12 148 122)"/>
+    <ellipse cx="100" cy="104" rx="57" ry="53" fill="${p.fur}" stroke="${INK}" stroke-width="5"/>
+    <ellipse cx="124" cy="94" rx="18" ry="16" fill="${p.a}" opacity=".45"/>
+    ${eyeDot(78, 96, 7)}${eyeDot(122, 96, 7)}
+    <ellipse cx="100" cy="132" rx="30" ry="21" fill="#FFF9F0" stroke="${INK}" stroke-width="3.4"/>
+    <ellipse cx="100" cy="124" rx="9" ry="6.5" fill="${INK}"/>
+    <path d="M100 130 v5" stroke="${INK}" stroke-width="3" stroke-linecap="round"/>
+    <path d="M94 138 q6 16 12 0 z" fill="#F58A9B" stroke="${INK}" stroke-width="2.8" stroke-linejoin="round"/>
+    ${cheeks(58, 142, 112)}
+    ${spark(164, 44, 11, p.a)}${spark(36, 68, 8, p.a)}`;
+  }
+};
+
+function svgChar(id, opt){
+  opt = opt || {};
+  const p = PAL[id] || PAL.cat;
+  const art = (ART[id] || ART.cat)(p);
+  const plate = opt.plate ? `<rect x="0" y="0" width="200" height="200" rx="34" fill="${p.t}"/>` : '';
+  return `<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="${esc(byId(id).short)}">${plate}${art}</svg>`;
+}
+
+const TREE_ICON = `<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true">
+  <path d="M50 8 L68 34 H58 L74 58 H62 L80 84 H20 L38 58 H26 L42 34 H32 Z" fill="#FFFFFF"/>
+  <rect x="44" y="84" width="12" height="10" rx="2.5" fill="#FFFFFF"/>
+  <circle cx="50" cy="16" r="5" fill="#FFD9A8"/>
+</svg>`;
+
+/* ============================================================================
+   이후는 화면 동작 코드입니다
+   ========================================================================== */
+AXES.forEach(ax => { ax.q = QUESTIONS.map((q, i) => q.axis === ax.id ? i : -1).filter(i => i >= 0); });
+const app = document.getElementById('app');
+const COUPON_BANNER = 'https://link.coupang.com/a/i7CCigA1o4';
+
+function esc(s){ return String(s == null ? '' : s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])); }
+const byId = id => TYPES.find(t => t.id === id) || TYPES[0];
+const dexOf = id => DEX[id] || DEX.cat;
+const palOf = id => PAL[id] || PAL.cat;
+
+function toast(msg){
+  const el = document.getElementById('toast');
+  el.textContent = msg;
+  el.classList.add('show');
+  clearTimeout(toast._t);
+  toast._t = setTimeout(() => el.classList.remove('show'), 2600);
+}
+
+function setTheme(pal){
+  const r = document.documentElement.style;
+  r.setProperty('--a', pal.a);
+  r.setProperty('--t', pal.t);
+  r.setProperty('--d', pal.d);
+  r.setProperty('--h', pal.h || pal.d);
+  r.setProperty('--bg', pal.t);
+  const meta = document.querySelector('meta[name="theme-color"]');
+  if (meta) meta.setAttribute('content', pal.t);
+}
+
+/* 바코드 그래픽 */
+function barcodeHtml(){
+  const bars = [1,2,1,1,3,1,2,1,1,1,2,3,1,1,2,1,3,1,1,2,1,1,3,1];
+  return `<div class="barcode" aria-hidden="true">${bars.map(n => `<i class="${n === 3 ? 'w' : ''}${n === 1 ? ' s' : ''}" style="width:${n === 1 ? 2 : n === 2 ? 3 : 5}px"></i>`).join('')}</div>`;
+}
+
+/* 도감 카드 (시작 미리보기 / 결과 공용) */
+function dexCardHtml(type, tab){
+  const d = dexOf(type.id);
+  const pal = palOf(type.id);
+  const intro = `
+    <div class="dex">
+      <div class="art">${svgChar(type.id, {})}</div>
+      <div class="side">
+        <div class="feat">
+          <h4>특징</h4>
+          <ul>${d.features.map(f => `<li>${esc(f)}</li>`).join('')}</ul>
+        </div>
+        <div class="lvl">
+          <h4>레벨</h4>
+          <ul>${d.levels.map(l => `<li><i>${esc(l[0])}</i><b>Lv.${l[1]}</b></li>`).join('')}</ul>
+        </div>
+      </div>
+    </div>
+    <div class="perf"><i class="l"></i><i class="r"></i><span>DEX</span></div>
+    <div class="likes">
+      <div>
+        <h4>LIKE <span class="en">좋아요</span></h4>
+        <ul>${d.likes.map(x => `<li>${esc(x)}</li>`).join('')}</ul>
+      </div>
+      <div class="hate">
+        <h4>HATE <span class="en">싫어요</span></h4>
+        <ul>${d.hates.map(x => `<li>${esc(x)}</li>`).join('')}</ul>
+      </div>
+    </div>`;
+  const tmi = `
+    <div class="tmi">
+      <div>
+        <h4>겉으로 보이는 나, 진짜 속마음</h4>
+        <div class="story">${type.story.map(p => `<p>${esc(p)}</p>`).join('')}</div>
+      </div>
+      <div class="block">
+        <h4>어? 이거 완전 난데?</h4>
+        <ul class="check">${type.check.map(c => `<li>${esc(c)}</li>`).join('')}</ul>
+      </div>
+      <p class="warn"><b>⚠️ 연말 주의보</b>${esc(type.warning)}</p>
+    </div>`;
+
+  return `<div class="ticket" id="dexCard">
+    <div class="tabs">
+      <button class="tab ${tab === 'intro' ? 'on' : ''}" type="button" data-tab="intro">소개</button>
+      <button class="tab ${tab === 'tmi' ? 'on' : ''}" type="button" data-tab="tmi">TMI</button>
+      <span class="tab-note">${esc(type.short)} 도감</span>
+    </div>
+    <div data-panel="intro" ${tab === 'intro' ? '' : 'hidden'}>${intro}</div>
+    <div data-panel="tmi" ${tab === 'tmi' ? '' : 'hidden'}>${tmi}</div>
+  </div>`;
+}
+
+function bindTabs(scope){
+  scope.querySelectorAll('.tab').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const name = btn.dataset.tab;
+      scope.querySelectorAll('.tab').forEach(b => b.classList.toggle('on', b === btn));
+      scope.querySelectorAll('[data-panel]').forEach(p => { p.hidden = p.dataset.panel !== name; });
+    });
+  });
+}
+
+/* 크리스마스 카운트다운 (60일 이내일 때만) */
+function countdownHtml(){
+  const now = new Date();
+  const today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+  let target = new Date(now.getFullYear(), 11, 25);
+  if (today > target) target = new Date(now.getFullYear() + 1, 11, 25);
+  const d = Math.round((target - today) / 86400000);
+  if (d > 60) return '';
+  if (d === 0) return '<div class="cd-wrap"><b>오늘이 크리스마스 🎄</b></div>';
+  return `<div class="cd-wrap"><span>🎄 크리스마스까지</span><b>D-${d}</b></div>`;
+}
+
+/* 시작 미리보기 캐릭터: 날짜에 따라 하루 한 마리 */
+function previewType(){
+  const now = new Date();
+  const day = Math.floor((Date.UTC(now.getFullYear(), now.getMonth(), now.getDate())) / 86400000);
+  return TYPES[day % TYPES.length];
+}
+
+/* ---------------- 채점 (기존 로직 그대로) ---------------- */
+function polesOf(answers){
+  const out = {};
+  AXES.forEach(ax => {
+    let a = 0, b = 0;
+    ax.q.forEach(qi => {
+      const p = QUESTIONS[qi].opts[answers[qi]].p;
+      if (p === ax.a) a++; else if (p === ax.b) b++;
+    });
+    out[ax.id] = a >= b ? ax.a : ax.b;
+  });
+  return out;
+}
+function keyOf(poles){ return AXES.map(ax => poles[ax.id]).join('-'); }
+function decide(answers){
+  const key = keyOf(polesOf(answers));
+  const t = TYPES.find(x => x.key === key);
+  return t ? t.id : TYPES[0].id;
+}
+function productLink(p){
+  const u = (p.url || '').trim();
+  if (u) return u;
+  return AFFILIATE.fallbackSearch + encodeURIComponent(p.name);
+}
+function giftsFor(typeId){
+  const filled = PRODUCTS.filter(p => p.type === typeId && (p.url || '').trim());
+  if (filled.length) return [filled[0]];
+  const first = PRODUCTS.find(p => p.type === typeId);
+  return first ? [first] : [];
+}
+function titleParts(type){
+  const i = type.name.lastIndexOf(type.short);
+  if (i > 0) return { head: type.name.slice(0, i).trim(), tail: type.short };
+  return { head: type.name, tail: '' };
+}
+
+/* ---------------- 상태 ---------------- */
+const state = { answers: [] };
+
+/* 1) 시작 화면 */
+function renderStart(){
+  setTheme({ a:'#F98A5B', t:'#FFF3EA', d:'#B85A22' });
+  const t = previewType();
+  const proof = SOCIAL_PROOF.participants
+    ? `지금까지 <b>${Number(SOCIAL_PROOF.participants).toLocaleString('ko-KR')}명</b>이 자기 캐릭터를 찾았어요`
+    : '12문항 · 약 1분 · 무료';
+  const chips = TYPES.map(x => `<button class="chip" type="button" data-id="${x.id}" title="${esc(x.short)} 미리보기" aria-label="${esc(x.short)} 미리보기">${svgChar(x.id, {})}</button>`).join('');
+
+  app.innerHTML = `
+    <section class="screen active">
+      <header class="hdr">
+        <div>
+          <p class="kicker">내시간.zip · 성격 도감</p>
+          <h1>나의 연말<br><em>캐릭터 도감</em></h1>
+        </div>
+        <div class="sym"><div class="box">${TREE_ICON}</div>${barcodeHtml()}</div>
+      </header>
+      <div class="rule"></div>
+      <p class="lede">눈 오는 밤, 연말 파티, 트리 앞의 나는?<br>12문항으로 <b>16마리 중 내 캐릭터</b>와 <b>찰떡 선물</b>까지 찾아요.</p>
+      ${dexCardHtml(t, 'intro')}
+      <div class="strip">
+        <div class="h"><b><i>16마리</i> 중 하난데, 눌러서 미리 보기</b><b>도감 ↓</b></div>
+        <div class="row">${chips}</div>
+      </div>
+      ${countdownHtml()}
+      <div class="cta-wrap">
+        <button class="cta" id="startBtn" type="button">테스트 시작하기</button>
+        <p class="cta-note">${proof}<br>결과에는 제휴(광고) 링크가 포함되어 있어요</p>
+      </div>
+    </section>`;
+
+  bindTabs(app);
+  app.querySelectorAll('.chip').forEach(chip => {
+    chip.addEventListener('click', () => {
+      const id = chip.dataset.id;
+      app.querySelectorAll('.chip').forEach(c => c.classList.toggle('on', c === chip));
+      const card = document.getElementById('dexCard');
+      const holder = document.createElement('div');
+      holder.innerHTML = dexCardHtml(byId(id), 'intro');
+      card.replaceWith(holder.firstElementChild);
+      bindTabs(app);
+    });
+  });
+  document.getElementById('startBtn').addEventListener('click', () => {
+    state.answers = [];
+    clearParams();
+    renderQuestion(0);
+  });
+}
+
+/* 2) 질문 화면 — 문항·선택지 문구는 기존 그대로 */
+function renderQuestion(idx){
+  setTheme({ a:'#F98A5B', t:'#FFF3EA', d:'#B85A22' });
+  const q = QUESTIONS[idx];
+  const pct = ((idx + 1) / QUESTIONS.length) * 100;
+  const opts = q.opts.map((o, i) => `
+      <button class="opt" type="button" data-i="${i}">
+        <span class="ico">${o.e}</span>
+        <span class="txt"><b>${esc(o.t)}</b>${o.s ? `<small>${esc(o.s)}</small>` : ''}</span>
+      </button>`).join('');
+
+  app.innerHTML = `
+    <section class="screen active">
+      <div class="progress">
+        <div class="bar"><i style="width:${pct}%"></i></div>
+        <span class="cnt">${idx + 1}/${QUESTIONS.length}</span>
+      </div>
+      <div class="q-wrap">
+        <div class="qcard">
+          <i class="notch l"></i><i class="notch r"></i>
+          <span class="qbadge">${idx + 1} / ${QUESTIONS.length}</span>
+          <h2>${esc(q.q)}</h2>
+          <p class="hint">${esc(q.hint)}</p>
+          ${idx > 0 ? '<button class="back" id="backBtn" type="button">← 이전 질문</button>' : ''}
+        </div>
+        <div class="opts">${opts}</div>
+      </div>
+      <p class="q-foot">정답은 없어요. 끌리는 쪽을 골라 주세요</p>
+    </section>`;
+
+  app.querySelectorAll('.opt').forEach(btn => {
+    btn.addEventListener('click', () => {
+      if (btn.classList.contains('on')) return;
+      app.querySelectorAll('.opt').forEach(b => b.classList.remove('on'));
+      btn.classList.add('on');
+      state.answers[idx] = Number(btn.dataset.i);
+      state.answers.length = idx + 1;
+      setTimeout(() => {
+        if (idx < QUESTIONS.length - 1) renderQuestion(idx + 1);
+        else showResult(null, true);
+      }, 170);
+    });
+  });
+
+  const back = document.getElementById('backBtn');
+  if (back) back.addEventListener('click', () => {
+    state.answers.length = idx - 1;
+    renderQuestion(idx - 1);
+  });
+
+  window.scrollTo({ top: 0, behavior: 'auto' });
+}
+
+/* 3) 결과 화면 */
+function showResult(typeId, push){
+  const id = typeId || decide(state.answers);
+  const type = byId(id);
+  const d = dexOf(id);
+  const pal = palOf(id);
+  setTheme(pal);
+
+  const best = byId(type.best.id);
+  const worst = byId(type.worst.id);
+  const complete = state.answers.length === QUESTIONS.length;
+  const poles = complete ? polesOf(state.answers) : null;
+  const tt = titleParts(type);
+  const gift = giftsFor(id)[0];
+
+  const switches = poles ? `
+      <div class="sub-head"><h3>나의 네 가지 <i>스위치</i></h3><span>3문항씩 · ${QUESTIONS.length}문항 완료</span></div>
+      <div class="switches">
+        ${AXES.map(ax => `<span><small>${ax.label}</small>${POLE_LABEL[poles[ax.id]]}</span>`).join('')}
+      </div>` : '';
+
+  const giftCard = gift ? `
+      <div class="gcard">
+        <div class="row">
+          <span class="gtier">${esc(TIERS[gift.tier].label)}</span>
+          <span class="gband">${esc(gift.band)}</span>
+        </div>
+        <h4>${esc(gift.name)}</h4>
+        <p class="price">${esc(gift.price)}</p>
+        <p class="why">${esc(gift.why)}</p>
+        <a class="gbuy" href="${esc(productLink(gift))}" target="_blank" rel="noopener sponsored">최저가·상품 보러가기 →</a>
+      </div>` : '';
+
+  const sharedTag = push ? '' : `<span class="shared-tag">🔗 공유받은 도감이에요</span>`;
+
+  app.innerHTML = `
+    <section class="screen active">
+      <header class="hdr">
+        <div>
+          <p class="kicker">나의 성격 도감 X 내시간.zip</p>
+          <h1>${esc(tt.head)} <em>${esc(tt.tail)}</em></h1>
+        </div>
+        <div class="sym"><div class="box">${svgChar(id, { plate:true })}</div>${barcodeHtml()}</div>
+      </header>
+      <div class="rule"></div>
+      ${sharedTag}
+      ${dexCardHtml(type, 'intro')}
+      <p class="quote">${esc(type.quote)}</p>
+      <div class="tags">${type.tags.map(x => `<span>${esc(x)}</span>`).join('')}</div>
+      ${switches}
+      <div class="sub-head"><h3>이 캐릭터와 <i>맞는 사람</i></h3><span>찰떡 · 환장</span></div>
+      <div class="match">
+        <div class="m-card">
+          <div class="top"><span class="av">${svgChar(best.id, {})}</span><span><small>찰떡 궁합</small><b>${esc(best.short)}</b></span></div>
+          <p>${esc(type.best.line)}</p>
+        </div>
+        <div class="m-card bad">
+          <div class="top"><span class="av">${svgChar(worst.id, {})}</span><span><small>환장 궁합</small><b>${esc(worst.short)}</b></span></div>
+          <p>${esc(type.worst.line)}</p>
+        </div>
+      </div>
+
+      <div class="save-block">
+        <p class="save-lead">▲ 도감 카드로 저장하기 ▲</p>
+        <button class="btn-accent" id="saveBtn" type="button">도감 카드 이미지로 저장</button>
+        <button class="btn-ghost" id="copyBtn" type="button">🔗 결과 링크 공유하기</button>
+      </div>
+
+      <div class="gift">
+        <div class="ghead"><h3>이 캐릭터의 <i>찰떡 연말 선물</i></h3></div>
+        ${giftCard}
+      </div>
+
+      <a class="promo" href="${COUPON_BANNER}" target="_blank" rel="noopener sponsored">
+        <span class="badge">🎄 연말 한정 특가</span>
+        <strong>크리스마스 트래블위크 혜택 모음</strong>
+        <small>연말 호캉스 · 스키 리프트권 · 테마파크 특가 보러가기 →</small>
+      </a>
+
+      <div class="disclosure">
+        <b>이 페이지는 쿠팡 파트너스 및 네이버 쇼핑 커넥트 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</b>
+      </div>
+
+      <button class="again" id="resetBtn" type="button">다시 테스트하기</button>
+      <p class="foot"><b>내시간.zip</b> · 나의 연말 캐릭터 도감</p>
+    </section>`;
+
+  bindTabs(app);
+  document.getElementById('copyBtn').addEventListener('click', () => copyShare(id));
+  document.getElementById('saveBtn').addEventListener('click', () => saveCard(id));
+  document.getElementById('resetBtn').addEventListener('click', () => {
+    state.answers = [];
+    clearParams();
+    renderStart();
+  });
+
+  if (push) setParams(id);
+  window.scrollTo({ top: 0, behavior: 'auto' });
+}
+
+/* ---------------- 공유 링크 ---------------- */
+function shareUrl(typeId){
+  try {
+    const u = new URL(window.location.href);
+    u.search = '';
+    u.searchParams.set('type', typeId);
+    return u.toString();
+  } catch (e) { return window.location.href; }
+}
+function setParams(typeId){
+  try { history.replaceState(null, '', shareUrl(typeId)); } catch (e) {}
+}
+function clearParams(){
+  try {
+    const u = new URL(window.location.href);
+    u.search = '';
+    history.replaceState(null, '', u.toString());
+  } catch (e) {}
+}
+async function copyShare(typeId){
+  const url = shareUrl(typeId);
+  const ok = await copyText(url);
+  toast(ok ? '링크가 복사됐어요. 친구에게 붙여 넣어 보세요 🎄' : '복사가 안 됐어요. 주소창의 주소를 복사해 주세요.');
+}
+async function copyText(text){
+  try {
+    if (navigator.clipboard && window.isSecureContext) {
+      await navigator.clipboard.writeText(text);
+      return true;
+    }
+  } catch (e) {}
+  try {
+    const ta = document.createElement('textarea');
+    ta.value = text;
+    ta.setAttribute('readonly', '');
+    ta.style.position = 'fixed';
+    ta.style.top = '-1000px';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    ta.setSelectionRange(0, ta.value.length);
+    const ok = document.execCommand('copy');
+    document.body.removeChild(ta);
+    return ok;
+  } catch (e) { return false; }
+}
+
+/* ---------------- 도감 카드 이미지 저장 ---------------- */
+function rr(ctx, x, y, w, h, r){
+  ctx.beginPath();
+  ctx.moveTo(x + r, y);
+  ctx.lineTo(x + w - r, y);
+  ctx.quadraticCurveTo(x + w, y, x + w, y + r);
+  ctx.lineTo(x + w, y + h - r);
+  ctx.quadraticCurveTo(x + w, y + h, x + w - r, y + h);
+  ctx.lineTo(x + r, y + h);
+  ctx.quadraticCurveTo(x, y + h, x, y + h - r);
+  ctx.lineTo(x, y + r);
+  ctx.quadraticCurveTo(x, y, x + r, y);
+  ctx.closePath();
+}
+function wrapLines(ctx, text, maxW){
+  const lines = [];
+  let line = '';
+  for (const ch of String(text)) {
+    const test = line + ch;
+    if (ctx.measureText(test).width > maxW && line) {
+      lines.push(line);
+      line = ch;
+    } else line = test;
+  }
+  if (line) lines.push(line);
+  return lines;
+}
+function drawText(ctx, text, x, y, o){
+  o = o || {};
+  ctx.save();
+  ctx.font = `${o.weight || 400} ${o.size || 30}px ${FONT}`;
+  ctx.fillStyle = o.color || '#241E19';
+  ctx.textAlign = o.align || 'left';
+  ctx.textBaseline = o.base || 'alphabetic';
+  const maxW = o.maxW || 9999;
+  const lh = o.lh || (o.size || 30) * 1.35;
+  let lines = wrapLines(ctx, text, maxW);
+  if (o.maxLines) lines = lines.slice(0, o.maxLines);
+  lines.forEach((ln, i) => ctx.fillText(ln, x, y + i * lh));
+  ctx.restore();
+  return lines.length * lh;
+}
+const FONT = '"Pretendard Variable", Pretendard, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif';
+
+function loadSvgImage(svg){
+  return new Promise((resolve, reject) => {
+    const blob = new Blob([svg], { type: 'image/svg+xml;charset=utf-8' });
+    const url = URL.createObjectURL(blob);
+    const img = new Image();
+    img.onload = () => { URL.revokeObjectURL(url); resolve(img); };
+    img.onerror = (e) => { URL.revokeObjectURL(url); reject(e); };
+    img.src = url;
+  });
+}
+
+async function buildCardImage(typeId){
+  const type = byId(typeId);
+  const d = dexOf(typeId);
+  const p = palOf(typeId);
+  const tt = titleParts(type);
+  const W = 1080, H = 1470;
+  const cv = document.createElement('canvas');
+  cv.width = W; cv.height = H;
+  const ctx = cv.getContext('2d');
+  if (document.fonts && document.fonts.ready) { try { await document.fonts.ready; } catch (e) {} }
+
+  ctx.fillStyle = p.t;
+  ctx.fillRect(0, 0, W, H);
+
+  // 머리글
+  drawText(ctx, '내시간.zip · 성격 도감', 72, 100, { size: 28, weight: 800, color: p.d });
+  drawText(ctx, tt.head, 72, 196, { size: 74, weight: 900, color: '#241E19', lh: 86, maxW: 780 });
+  if (tt.tail) drawText(ctx, tt.tail, 72, 282, { size: 74, weight: 900, color: p.a });
+
+  // 카드
+  const cx = 60, cy = 330, cw = 960, chh = 1020;
+  ctx.save();
+  ctx.shadowColor = 'rgba(96,58,25,.14)';
+  ctx.shadowBlur = 40;
+  ctx.shadowOffsetY = 14;
+  ctx.fillStyle = '#FFFFFF';
+  rr(ctx, cx, cy, cw, chh, 42);
+  ctx.fill();
+  ctx.restore();
+
+  // 일러스트 판
+  const ax = cx + 42, ay = cy + 42, aw = 400, ah = 400;
+  ctx.fillStyle = p.t;
+  rr(ctx, ax, ay, aw, ah, 26);
+  ctx.fill();
+  try {
+    const img = await loadSvgImage(svgChar(typeId, {}).replace('<svg ', '<svg width="400" height="400" '));
+    ctx.drawImage(img, ax + 8, ay + 8, aw - 16, ah - 16);
+  } catch (e) {}
+
+  // 특징
+  const tx = ax + aw + 26, tw = cw - (aw + 26) - 42;
+  ctx.fillStyle = p.t;
+  rr(ctx, tx, ay, tw, 172, 22); ctx.fill();
+  drawText(ctx, '특징', tx + 22, ay + 44, { size: 30, weight: 900, color: p.d });
+  d.features.slice(0, 2).forEach((f, i) => {
+    ctx.fillStyle = p.a;
+    ctx.beginPath(); ctx.arc(tx + 28, ay + 78 + i * 52 - 8, 5, 0, Math.PI * 2); ctx.fill();
+    drawText(ctx, f, tx + 44, ay + 78 + i * 52, { size: 22, weight: 700, color: '#4A3D33', maxW: tw - 60, lh: 30, maxLines: 2 });
+  });
+
+  // 레벨
+  const ly = ay + 190;
+  ctx.fillStyle = p.a;
+  rr(ctx, tx, ly, tw, 186, 22); ctx.fill();
+  drawText(ctx, '레벨', tx + 22, ly + 42, { size: 30, weight: 900, color: '#FFFFFF' });
+  d.levels.forEach((l, i) => {
+    drawText(ctx, l[0], tx + 22, ly + 86 + i * 38, { size: 23, weight: 800, color: '#FFFFFF' });
+    drawText(ctx, 'Lv.' + l[1], tx + tw - 22, ly + 86 + i * 38, { size: 23, weight: 900, color: '#FFFFFF', align: 'right' });
+  });
+
+  // 점선 + 노치
+  const dy = cy + 520;
+  ctx.save();
+  ctx.strokeStyle = '#E6D8CB';
+  ctx.lineWidth = 5;
+  ctx.setLineDash([14, 12]);
+  ctx.beginPath(); ctx.moveTo(cx + 26, dy); ctx.lineTo(cx + cw - 26, dy); ctx.stroke();
+  ctx.restore();
+  [cx, cx + cw].forEach(x => {
+    ctx.fillStyle = p.t;
+    ctx.beginPath(); ctx.arc(x, dy, 26, 0, Math.PI * 2); ctx.fill();
+  });
+
+  // LIKE / HATE
+  const colW = (cw - 84 - 26) / 2;
+  const cols = [
+    { x: cx + 42, title: 'LIKE 좋아요', items: d.likes, color: p.d, bg: p.t },
+    { x: cx + 42 + colW + 26, title: 'HATE 싫어요', items: d.hates, color: '#D9503C', bg: '#FFF0EE' }
+  ];
+  cols.forEach(c => {
+    ctx.fillStyle = c.bg;
+    rr(ctx, c.x, dy + 40, colW, 268, 24); ctx.fill();
+    drawText(ctx, c.title, c.x + 22, dy + 88, { size: 26, weight: 900, color: c.color });
+    c.items.forEach((it, i) => {
+      ctx.fillStyle = c.color;
+      ctx.beginPath(); ctx.arc(c.x + 28, dy + 128 + i * 56 - 8, 5, 0, Math.PI * 2); ctx.fill();
+      drawText(ctx, it, c.x + 44, dy + 128 + i * 56, { size: 20, weight: 700, color: '#4A3D33', maxW: colW - 70, lh: 27, maxLines: 2 });
+    });
+  });
+
+  // 감탄 문구
+  drawText(ctx, type.quote, cx + 42, dy + 368, { size: 30, weight: 800, color: p.d, maxW: cw - 84, lh: 40 });
+
+  // 바닥 브랜드
+  drawText(ctx, '내시간.zip · 나의 연말 캐릭터 도감', W / 2, H - 88, { size: 26, weight: 800, color: p.d, align: 'center' });
+  drawText(ctx, '12문항으로 찾는 나의 연말 캐릭터', W / 2, H - 48, { size: 22, weight: 600, color: p.d, align: 'center' });
+  ctx.globalAlpha = 0.55;
+  drawText(ctx, '내시간.zip', W - 72, 62, { size: 22, weight: 800, color: p.d, align: 'right' });
+  ctx.globalAlpha = 1;
+
+  return cv.toDataURL('image/png');
+}
+
+async function saveCard(typeId){
+  const btn = document.getElementById('saveBtn');
+  const label = btn ? btn.textContent : '';
+  if (btn) { btn.disabled = true; btn.textContent = '도감 카드 만드는 중…'; }
+  try {
+    const url = await buildCardImage(typeId);
+    const name = 'yearend-dex-' + typeId + '.png';
+    const sheet = document.getElementById('sheet');
+    const img = document.getElementById('sheetImg');
+    const dl = document.getElementById('sheetDl');
+    img.src = url;
+    dl.href = url;
+    dl.setAttribute('download', name);
+    sheet.hidden = false;
+    try {
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = name;
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      toast('도감 카드를 저장했어요. 안 보이면 이미지를 꾹 눌러 저장해 주세요 🎄');
+    } catch (e) {
+      toast('이미지를 꾹 눌러 저장해 주세요 🎄');
+    }
+  } catch (e) {
+    toast('이미지를 만들지 못했어요. 잠시 후 다시 시도해 주세요.');
+  } finally {
+    if (btn) { btn.disabled = false; btn.textContent = label; }
+  }
+}
+
+/* ---------------- 시작 ---------------- */
+function boot(){
+  let r = null;
+  try {
+    const sp = new URL(window.location.href).searchParams;
+    r = sp.get('type') || sp.get('result');
+  } catch (e) {}
+  if (r && TYPES.some(t => t.id === r)) showResult(r, false);
+  else renderStart();
+  const close = document.getElementById('sheetClose');
+  if (close) close.addEventListener('click', () => { document.getElementById('sheet').hidden = true; });
+  const sheet = document.getElementById('sheet');
+  if (sheet) sheet.addEventListener('click', (e) => { if (e.target === sheet) sheet.hidden = true; });
+}
+boot();
+
+/* 테스트·디버깅용 (배포해도 문제 없습니다) */
+window.__test = {
+  TYPES, QUESTIONS, PRODUCTS, TIERS, AXES, POLE_LABEL, DEX, PAL, decide, polesOf, keyOf, giftsFor, productLink,
+  state, showResult, setAnswers: a => { state.answers = a.slice(); }, svgChar, buildCardImage
+};
+
+</script>
+</body>
+</html>
